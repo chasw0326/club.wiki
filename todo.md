@@ -1,1 +1,2 @@
-todo
+예외처리는 GlobalExceptionHandelr로 구성할것
+ㄴ ResponseEntity로 던질것
