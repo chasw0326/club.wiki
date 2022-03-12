@@ -6,7 +6,6 @@
 1. 예외처리
     - GlobalExceptionHandler로 구성
     - ResponseEntity로 던질것
-    -
 1. 로깅방식
 1. 유효성 검사 방식
 1. DTO 사용 방식 통일
