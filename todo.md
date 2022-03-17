@@ -16,3 +16,5 @@
 1. Controller 리턴 타입(API 리턴 타입) 통일
 1. 멀티 쓰레드 구조 적용
 1. 페이징 처리 방법 수정
+1. URL multi value 처리 방식
+    - [Spring — Passing list and array of values as URL parameters](https://medium.com/@AADota/spring-passing-list-and-array-of-values-as-url-parameters-1ed9bbdf0cb2)
