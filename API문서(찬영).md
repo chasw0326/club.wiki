@@ -10,11 +10,12 @@
 
 ### Request
 
-| param    | type         | required | description                 |
-|----------|--------------|----------|-----------------------------|
-| name     | query string | false    | 동아리명                    |
-| category | query string | false    | 카테고리 코드(ex.1,2,3,4,5) |
-
+| param    | type         | required | description                                         |
+|----------|--------------|----------|-----------------------------------------------------|
+| name     | query string | false    | 동아리명                                            |
+| category | query string | false    | 카테고리 코드(ex.1,2,3,4,5)                         |
+|          |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
+|          |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
 
 ### Response
 
