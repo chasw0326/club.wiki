@@ -1,3 +1,300 @@
-## API문서 - 찬영(취합 전)
+# 2.Club 
 
-- Category, Club, ClubJoinState 도메인
+## 2-1.동아리 조회
+
+- 사용자가 등록한 대학교와 같은 대학교에 있는 동아리 목록을 반환한다.
+
+### URL
+
+- `GET /api/clubs`
+
+### Request
+
+| param    | type         | required | description                 |
+|----------|--------------|----------|-----------------------------|
+| name     | query string | false    | 동아리명                    |
+| category | query string | false    | 카테고리 코드(ex.1,2,3,4,5) |
+
+
+### Response
+
+
+---
+
+## 2-1. 동아리 상세정보 조회
+
+- 동아리 상세 정보를 반환한다.
+
+### URL
+
+- `GET /api/clubs/{clubId}`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-2. 동아리 생성
+
+- 동아리를 생성할 수 있다.
+
+### URL
+
+- `POST /api/clubs`
+
+### Request
+
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| name        | body | true     | 동아리명                    |
+| address     | body | true     | 대학교 내 동아리 위치       |
+| description | body | true     | 동아리 소개                 |
+| category    | body | true     | 카테고리 코드(ex.1,2,3,4,5) |
+| image_url   | body | false    | 동아리 대표 이미지          |
+
+### Response
+
+
+---
+
+## 2-3. 동아리 정보 수정
+
+- 동아리 정보를 수정할 수 있다.
+
+#### 제약사항
+
+- 동아리 마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `PUT /api/clubs/{clubId}`
+
+### Request
+
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| name        | body | true     | 동아리명                    |
+| address     | body | false    | 대학교 내 동아리 위치       |
+| description | body | false    | 동아리 소개                 |
+| category    | body | false    | 카테고리 코드(ex.1,2,3,4,5) |
+| image_url   | body | false    | 동아리 대표 이미지          |
+
+### Response
+
+---
+
+
+## 2-4. 동아리 삭제
+
+- 동아리를 삭제할 수 있다.
+
+#### 제약사항
+
+- 동아리 마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `DELETE /api/clubs/{clubId}`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-5. 동아리 가입자 목록 조회
+
+- 클럽에 가입한 사용자 목록을 반환한다.
+
+#### 제약사항
+
+- 동아리 멤버/운영진마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `GET /api/clubs/{clubId}/member`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-6. 동아리 가입 신청자 목록 조회
+
+- 클럽에 가입신청을 한 사용자 목록을 반환한다.
+
+#### 제약사항
+
+- 동아리 운영진/마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `GET /api/clubs/{clubId}/non-member`
+
+### Request
+
+- None 
+
+### Response
+
+---
+
+## 2-7. 동아리 가입 신청
+
+- 동아리 가입신청을 할 수 있다.
+
+#### 제약사항
+
+- 동아리를 가입하지 않은 사용자만 사용가능
+
+### URL
+
+- `POST api/clubs/{clubId}/member`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-8. 동아리 탈퇴
+
+- 동아리를 탈퇴할 수 있다.
+
+#### 제약사항
+
+- 동아리 내 멤버/운영진/마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `DELETE api/clubs/{clubId}/member`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-9. 동아리 강퇴
+
+- userId에 해당하는 사용자를 동아리에서 탈퇴시킬 수 있다.
+
+#### 제약사항
+
+- 동아리 운영진/마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `DELETE api/clubs/{clubId}/member/{userId}`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-10. 가입신청 승인(동아리 멤버로 변경)
+
+- userId에 해당하는 사용자를 동아리 멤버로 변경한다. 
+
+#### 제약사항
+
+- 동아리 운영진/마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `PUT api/clubs/{clubId}/member/{userId}`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-11. 동아리 운영진으로 변경
+
+- userId에 해당하는 사용자를 동아리 운영진으로 변경한다. 
+
+#### 제약사항
+
+- 동아리 마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `PUT api/clubs/{clubId}/manager/{userId}`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-12. 동아리 마스터 변경
+
+- 동아리 마스터(관리자)를 userId에 해당하는 사용자로 변경한다 
+
+#### 제약사항
+
+- 동아리 마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `PUT api/clubs/{clubId}/master/{userId}`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+# 3.User 
+
+## 3-1. 사용자가 가입한 동아리 목록 조회
+
+- 사용자가 가입한 동아리 목록을 반환한다.
+
+### URL
+
+- `GET /api/users/joined-club`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 3-2. 사용자가 가입신청한 동아리 목록 조회
+
+- 가입신청을 했지만 가입이 완료되지 않은 동아리 목록을 반환한다.
+
+### URL
+
+- `GET /api/users/not-joined-club`
+
+### Request
+
+- None
+
+### Response
