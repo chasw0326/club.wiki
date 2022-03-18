@@ -1,4 +1,4 @@
-# 1.User 
+# 1. User 
 
 ## 1-1. 사용자의 가입 동아리 조회
 
@@ -32,7 +32,7 @@
 
 ---
 
-# 2.Category
+# 2. Category
 
 ## 2-1. 카테고리 목록 조회
 
@@ -68,7 +68,7 @@
 
 ## 2-3. 카테고리 생성
 
-- 동아리 카테고리 생성할 수 있다.
+- 동아리 카테고리를 생성할 수 있다.
 
 ### URL
 
@@ -135,7 +135,7 @@
 | param    | type         | required | description                                         |
 |----------|--------------|----------|-----------------------------------------------------|
 | name     | query string | false    | 동아리명                                            |
-| category | query string | false    | 카테고리 코드(ex.1,2,3,4,5)                         |
+| category | query string | false    | 카테고리 id(ex.1,2,3,4,5)                         |
 |          |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
 |          |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
 
@@ -175,7 +175,7 @@
 | name        | body | true     | 동아리명                    |
 | address     | body | true     | 대학교 내 동아리 위치       |
 | description | body | true     | 동아리 소개                 |
-| category    | body | true     | 카테고리 코드(ex.1,2,3,4,5) |
+| category    | body | true     | 카테고리 id(ex.1,2,3,4,5) |
 | image_url   | body | false    | 동아리 대표 이미지          |
 
 ### Response
@@ -202,7 +202,7 @@
 | name        | body | true     | 동아리명                    |
 | address     | body | false    | 대학교 내 동아리 위치       |
 | description | body | false    | 동아리 소개                 |
-| category    | body | false    | 카테고리 코드(ex.1,2,3,4,5) |
+| category    | body | false    | 카테고리 id(ex.1,2,3,4,5) |
 | image_url   | body | false    | 동아리 대표 이미지          |
 
 ### Response
