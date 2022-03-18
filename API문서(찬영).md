@@ -34,6 +34,90 @@
 
 # 2.Category
 
+## 2-1. 카테고리 목록 조회
+
+- 동아리 카테고리 목록을 반환한다.
+
+### URL
+
+- `GET /api/category`
+
+### Request
+
+- None
+
+### Response
+ 
+---
+
+## 2-2. 카테고리 조회
+
+- id에 해당하는 동아리 카테고리를 반환한다.
+
+### URL
+
+- `GET /api/category/{id}`
+
+### Request
+
+- None
+
+### Response
+
+---
+
+## 2-3. 카테고리 생성
+
+- 동아리 카테고리 생성할 수 있다.
+
+### URL
+
+- `POST /api/category`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| name        | body | true     | 카테고리명    |
+| description | body | true     | 카테고리 설명 |
+
+### Response
+
+---
+
+## 2-4. 카테고리 수정
+
+- 동아리 카테고리를 수정할 수 있다.
+
+### URL
+
+- `PUT /api/category/{id}`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| name        | body | false    | 카테고리명    |
+| description | body | false    | 카테고리 설명 |
+
+### Response
+
+---
+
+## 2-5. 카테고리 삭제
+
+- 동아리 카테고리를 지울 수 있다.
+
+### URL
+
+- `DELETE /api/category/{id}`
+
+### Request
+
+- None
+
+### Response
+
 ---
 
 # 3.Club 
