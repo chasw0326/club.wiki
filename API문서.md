@@ -199,6 +199,8 @@
 
 ### Response
 
+- 성공(200)
+
 ```json
 {
     "id": 6,
@@ -211,19 +213,35 @@
     "members": [
         {
             "join_state": "관리자",
-            "name": "테스트3"
+            "name": "홍길동"
         },
         {
             "join_state": "운영진",
-            "name": "테스트2"
+            "name": "김철수"
         },
         {
             "join_state": "일반 회원",
-            "name": "테스트"
+            "name": "전우치"
         },
         {
             "join_state": "일반 회원",
-            "name": "테스트1"
+            "name": "김첨지"
+        }
+    ]
+}
+
+{
+    "id": 1,
+    "name": "문화/예술/공연1",
+    "address": "A동",
+    "university": "서울사이버대학교",
+    "description": "문화/예술/공연 동아리입니다.",
+    "image_url": null,
+    "category": "문화/예술/공연",
+    "members": [
+        {
+            "join_state": "관리자",
+            "name": "홍길동"
         }
     ]
 }
