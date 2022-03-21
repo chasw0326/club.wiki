@@ -133,7 +133,7 @@
 | name        | body | true     | 카테고리명    |
 | description | body | true     | 카테고리 설명 |
 
-- Request 예시
+#### Request 예시
 
 ```json
 {
@@ -171,7 +171,7 @@
 | name        | body | false    | 카테고리명    |
 | description | body | false    | 카테고리 설명 |
 
-- Request 예시
+#### Request 예시
 
 ```json
 {
@@ -352,7 +352,9 @@
 | category    | body | true     | 카테고리 id(ex.1,2,3,4,5) |
 | image_url   | body | false    | 동아리 대표 이미지          |
 
-- Request 예시
+#### Request 예시
+
+- imageUrl이 없는 경우
 
 ```json
 {
@@ -360,6 +362,18 @@
     "address": "A동",
     "description": "뮤지컬을 주로 관람하는 동아리입니다.",
     "category": 1
+}
+```
+
+- imageUrl이 있는 경우
+
+```json
+{
+    "name": "주짓수 동아리",
+    "address": "C동",
+    "description": "주짓수를 하는 동아리입니다.",
+    "category": 6,
+    "image_url": "this-is-image-url"
 }
 ```
 
@@ -376,6 +390,16 @@
     "description": "뮤지컬을 주로 관람하는 동아리입니다.",
     "image_url": null,
     "category": 1
+}
+
+{
+    "id": 22,
+    "name": "주짓수 동아리",
+    "address": "C동",
+    "university": "서울사이버대학교",
+    "description": "주짓수를 하는 동아리입니다.",
+    "image_url": "this-is-image-url",
+    "category": 6
 }
 ```
 
