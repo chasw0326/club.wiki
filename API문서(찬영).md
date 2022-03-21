@@ -129,6 +129,11 @@
 ### URL
 
 - `GET /api/clubs`
+- `GET /api/clubs?name=어학`
+- `GET /api/clubs?category=3`
+- `GET /api/clubs?category=1,2,3`
+- `GET /api/clubs?name=어학&category=5`
+- `GET /api/clubs?name=어학&category=1,2,5`
 
 ### Request
 
@@ -141,7 +146,7 @@
 
 ### Response
 
-```json
+```
 // 성공 (200)
 [
     {
