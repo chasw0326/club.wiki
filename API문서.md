@@ -229,22 +229,6 @@
         }
     ]
 }
-
-{
-    "id": 1,
-    "name": "문화/예술/공연1",
-    "address": "A동",
-    "university": "서울사이버대학교",
-    "description": "문화/예술/공연 동아리입니다.",
-    "image_url": null,
-    "category": "문화/예술/공연",
-    "members": [
-        {
-            "join_state": "관리자",
-            "name": "홍길동"
-        }
-    ]
-}
 ```
 
 ---
