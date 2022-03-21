@@ -199,6 +199,36 @@
 
 ### Response
 
+```json
+{
+    "id": 6,
+    "name": "체육1",
+    "address": "A동",
+    "university": "서울사이버대학교",
+    "description": "체육 동아리입니다.",
+    "image_url": null,
+    "category": "체육",
+    "members": [
+        {
+            "join_state": "관리자",
+            "name": "테스트3"
+        },
+        {
+            "join_state": "운영진",
+            "name": "테스트2"
+        },
+        {
+            "join_state": "일반 회원",
+            "name": "테스트"
+        },
+        {
+            "join_state": "일반 회원",
+            "name": "테스트1"
+        }
+    ]
+}
+```
+
 ---
 
 ## 3-3. 동아리 생성
