@@ -146,8 +146,9 @@
 
 ### Response
 
-```
-// 성공 (200)
+- 성공(200)
+
+```json
 [
     {
         "id": 6,
@@ -177,36 +178,6 @@
         "description": "창업/취업 동아리입니다.",
         "image_url": null,
         "category": 4,
-        "club_members": 1
-    },
-    {
-        "id": 3,
-        "name": "학술/교양1",
-        "address": "A동",
-        "university": "서울사이버대학교",
-        "description": "학술/교양 동아리입니다.",
-        "image_url": null,
-        "category": 3,
-        "club_members": 1
-    },
-    {
-        "id": 2,
-        "name": "봉사/사회활동1",
-        "address": "A동",
-        "university": "서울사이버대학교",
-        "description": "봉사/사회활동 동아리입니다.",
-        "image_url": null,
-        "category": 2,
-        "club_members": 1
-    },
-    {
-        "id": 1,
-        "name": "문화/예술/공연1",
-        "address": "A동",
-        "university": "서울사이버대학교",
-        "description": "문화/예술/공연 동아리입니다.",
-        "image_url": null,
-        "category": 1,
         "club_members": 1
     }
 ]
