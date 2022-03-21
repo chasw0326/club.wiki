@@ -216,6 +216,9 @@
 
 ### Response
 
+- 성공(200)
+  - 별도의 Response Body 없음
+
 ---
 
 # 3.Club 
