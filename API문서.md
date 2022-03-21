@@ -133,7 +133,26 @@
 | name        | body | true     | 카테고리명    |
 | description | body | true     | 카테고리 설명 |
 
+- Request 예시
+
+```json
+{
+    "name": "프로그래밍",
+    "description": "프로그래밍 관련 동아리입니다."
+}
+```
+
 ### Response
+
+- 성공(200)
+
+```json
+{
+    "id": 8,
+    "name": "프로그래밍",
+    "description": "프로그래밍 관련 동아리입니다."
+}
+```
 
 ---
 
