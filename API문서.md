@@ -352,8 +352,32 @@
 | category    | body | true     | 카테고리 id(ex.1,2,3,4,5) |
 | image_url   | body | false    | 동아리 대표 이미지          |
 
+- Request 예시
+
+```json
+{
+    "name": "뮤지컬 관람 동아리",
+    "address": "A동",
+    "description": "뮤지컬을 주로 관람하는 동아리입니다.",
+    "category": 1
+}
+```
+
 ### Response
 
+- 성공(200)
+
+```json
+{
+    "id": 22,
+    "name": "뮤지컬 관람 동아리",
+    "address": "A동",
+    "university": "서울사이버대학교",
+    "description": "뮤지컬을 주로 관람하는 동아리입니다.",
+    "image_url": null,
+    "category": 1
+}
+```
 
 ---
 
