@@ -421,7 +421,7 @@
 
 | param       | type | required | description                 |
 |-------------|------|----------|-----------------------------|
-| name        | body | true     | 동아리명                    |
+| name        | body | false    | 동아리명                    |
 | address     | body | false    | 대학교 내 동아리 위치       |
 | description | body | false    | 동아리 소개                 |
 | category    | body | false    | 카테고리 id(ex.1,2,3,4,5) |
