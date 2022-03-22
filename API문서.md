@@ -495,7 +495,37 @@
 | category    | body | false    | 카테고리 id(ex.1,2,3,4,5) |
 | image_url   | body | false    | 동아리 대표 이미지          |
 
+#### Request 예시
+
+```json
+{
+    "address": "B동"
+}
+
+{
+    "name": "문화/예술/공연",
+    "address": "B동",
+    "description": "동아리 수정 테스트입니다.",
+    "category": 3,
+    "image_url": "this_is_image_url"
+}
+```
+
 ### Response
+
+- 성공(200)
+
+```json
+{
+    "id": 1,
+    "name": "문화/예술/공연",
+    "address": "B동",
+    "university": "서울사이버대학교",
+    "description": "동아리 수정 테스트입니다.",
+    "image_url": "this_is_image_url",
+    "category": 3
+}
+```
 
 ---
 
