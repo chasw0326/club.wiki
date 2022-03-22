@@ -82,6 +82,22 @@
 
 ### Response
 
+- 성공(200)
+
+```json
+[
+    {
+        "id": 4,
+        "name": "창업/취업1",
+        "address": "A동",
+        "university": "서울사이버대학교",
+        "description": "창업/취업 동아리입니다.",
+        "image_url": "",
+        "category": 4
+    }
+]
+```
+
 ---
 
 # 2. Category
