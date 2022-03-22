@@ -532,6 +532,40 @@
 
 ### Response
 
+- 성공(200)
+
+```json
+[
+    {
+        "user_id": 4,
+        "email": "test3@gmail.com",
+        "name": "테스트3",
+        "nickname": "테스트닉네임",
+        "profile_url": null,
+        "club_id": 1,
+        "join_state_code": 4
+    },
+    {
+        "user_id": 3,
+        "email": "test2@gmail.com",
+        "name": "테스트2",
+        "nickname": "테스트닉네임",
+        "profile_url": null,
+        "club_id": 1,
+        "join_state_code": 4
+    },
+    {
+        "user_id": 2,
+        "email": "test1@gmail.com",
+        "name": "테스트1",
+        "nickname": "테스트닉네임",
+        "profile_url": null,
+        "club_id": 1,
+        "join_state_code": 4
+    }
+]
+```
+
 ---
 
 ## 3-8. 동아리 가입 신청
