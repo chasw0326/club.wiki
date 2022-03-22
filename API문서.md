@@ -469,6 +469,49 @@
 
 ### Response
 
+- 성공(200)
+
+```json
+[
+    {
+        "user_id": 4,
+        "email": "test3@gmail.com",
+        "name": "테스트3",
+        "nickname": "테스트닉네임",
+        "profile_url": null,
+        "club_id": 6,
+        "join_state_code": 1
+    },
+    {
+        "user_id": 3,
+        "email": "test2@gmail.com",
+        "name": "테스트2",
+        "nickname": "테스트닉네임",
+        "profile_url": null,
+        "club_id": 6,
+        "join_state_code": 2
+    },
+    {
+        "user_id": 2,
+        "email": "test1@gmail.com",
+        "name": "테스트1",
+        "nickname": "테스트닉네임",
+        "profile_url": null,
+        "club_id": 6,
+        "join_state_code": 3
+    },
+    {
+        "user_id": 1,
+        "email": "test@gmail.com",
+        "name": "테스트",
+        "nickname": "테스트닉네임",
+        "profile_url": null,
+        "club_id": 6,
+        "join_state_code": 3
+    }
+]
+```
+
 ---
 
 ## 3-7. 동아리 가입 신청자 목록 조회
