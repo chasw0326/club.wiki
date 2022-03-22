@@ -14,6 +14,58 @@
 
 ### Response
 
+- 성공(200)
+
+```json
+[
+    {
+        "id": 6,
+        "name": "체육1",
+        "address": "A동",
+        "university": "서울사이버대학교",
+        "description": "체육 동아리입니다.",
+        "image_url": "",
+        "category": 6
+    },
+    {
+        "id": 5,
+        "name": "어학1",
+        "address": "A동",
+        "university": "서울사이버대학교",
+        "description": "어학 동아리입니다.",
+        "image_url": "",
+        "category": 5
+    },
+    {
+        "id": 3,
+        "name": "학술/교양1",
+        "address": "A동",
+        "university": "서울사이버대학교",
+        "description": "학술/교양 동아리입니다.",
+        "image_url": "",
+        "category": 3
+    },
+    {
+        "id": 2,
+        "name": "봉사/사회활동1",
+        "address": "A동",
+        "university": "서울사이버대학교",
+        "description": "봉사/사회활동 동아리입니다.",
+        "image_url": "",
+        "category": 2
+    },
+    {
+        "id": 1,
+        "name": "문화/예술/공연1",
+        "address": "A동",
+        "university": "서울사이버대학교",
+        "description": "문화/예술/공연 동아리입니다.",
+        "image_url": "",
+        "category": 1
+    }
+]
+```
+
 ---
 
 ## 1-2. 사용자의 가입신청 동아리 조회
