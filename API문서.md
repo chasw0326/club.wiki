@@ -1,6 +1,42 @@
 # 1. User 
 
-## 1-1. 사용자의 가입 동아리 조회
+## 1-1. 회원가입
+
+- 회원가입
+
+### URL
+
+- `GET /auth/signup`
+
+### Request
+
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| email        | body | true     | 이메일                       |
+| password     | body | true     | 비밀번호(영소문자, 대문자, 특수문자, 숫자 포함 8~20글자 |
+| name         | body | true     | 이름                 |
+| nickname     | body | true     | 닉네임 (영어랑 숫자 혼합|
+| university   | body | true     | 대학교          |
+| introduction | body | true     | 자기소개          |
+
+#### Request 예시
+
+```json
+{
+    "email": "testing@gmail.com",
+    "password": "abcABC123!@#",
+    "name": "홍길동",
+    "nickname": "testNickname",
+    "university": "한국대학교",
+    "introduction": "안녕하세요"
+}
+```
+
+#### Response 예시
+
+- 성공(200)
+---
+## 1-3. 사용자의 가입 동아리 조회
 
 - 사용자가 가입한 동아리 목록을 반환한다.
 
@@ -68,7 +104,7 @@
 
 ---
 
-## 1-2. 사용자의 가입신청 동아리 조회
+## 1-4. 사용자의 가입신청 동아리 조회
 
 - 가입신청을 했지만 가입이 완료되지 않은 동아리 목록을 반환한다.
 
