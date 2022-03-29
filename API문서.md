@@ -1157,3 +1157,124 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 - 성공(200)
   - 별도의 Response Body 없음
+
+# 4. Post 
+
+## 4-1. 동아리 게시판 글 작성
+
+- 사용자가 본인이 가입한 동아리라면 글을 작성할 수 있다.
+
+### URL
+
+- `POST api/post/?clubId={clubId}`
+
+### Request
+
+| param    | type         | required | description                                         |
+|----------|--------------|----------|------------------------------------|
+| title    | string       | true     | 제목                |
+| content  | string       | true     | 내용                            |
+
+
+```json    
+{
+    "title": "포스트수정제목",
+    "content": "포스트수정내용"
+}    
+```
+
+### Response
+
+- 성공(200)
+
+---
+
+## 4-2. 동아리 글 조회
+
+- 사용자가 본인이 가입한 동아리라면 글 목록을 보여준다.
+
+### URL
+
+- `GET api/post/?clubId={clubId}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+[
+    {
+        "postId" : 40
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "포스트제목",
+        "content": "포스트내용",
+        "createdAt": "2022-03-29T18:32:59.439924",
+        "commentCnt": 0
+    },
+    {
+        "postId" : 39
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목2",
+        "content": "내용2",
+        "createdAt": "2022-03-29T18:18:55.394366",
+        "commentCnt": 0
+    },
+    {
+        "postId" : 38
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목2",
+        "content": "내용2",
+        "createdAt": "2022-03-29T18:18:54.838808",
+        "commentCnt": 0
+    }
+]
+```
+---
+
+## 4-3. 동아리 글 수정
+
+- 글 작성자만 수정이 가능하다.
+
+### URL
+
+- `PUT api/post/{postId}/?clubId={clubId}`
+
+### Request
+
+```json    
+{
+    "title": "수정제목",
+    "content": "수정내용"
+}    
+```
+
+### Response
+
+- 성공(200)
+
+---
+
+## 4-3. 동아리 글 수정
+
+- 글 작성자만 수정이 가능하다.
+
+### URL
+
+- `DELETE api/post/{postId}/?clubId={clubId}`
+
+### Request
+
+- None
+    
+### Response
+
+- 성공(200)
+
+---
