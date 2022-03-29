@@ -35,7 +35,31 @@
 #### Response 예시
 
 - 성공(200)
+
+## 1-2. 로그인
+
+- 사용자의 정보로 로그인한다.
+
+## URL
+
+- `POST /auth/signin`
+
+### Request 예시
+
+```json
+{
+   "email" : "test@gmail.com",
+   "password" : "1q2w3eQWE!@#"
+}
+```
+
+### Response 예시
+
+```text
+eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI5QG5hdmVyLmNvbSJ9.nN_yyOcOwLncc-OHPMRBXdngtTHaOdEJulG5_HHKRq0
+```
 ---
+
 ## 1-3. 사용자의 가입 동아리 조회
 
 - 사용자가 가입한 동아리 목록을 반환한다.
