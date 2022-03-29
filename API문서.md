@@ -280,6 +280,174 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ---
 
+## 1-8. 사용자가 작성한 글 목록
+
+- 사용자가 작성한 글 목록을 가져온다.
+
+### URL
+
+- `PUT /api/user/posts`
+
+### Request
+
+- none
+
+### Response
+
+- 성공(200)
+
+
+```json
+[
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목4",
+        "content": "내용4",
+        "createdAt": "2022-03-29T18:21:05.026716",
+        "commentCnt": 0
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목4",
+        "content": "내용4",
+        "createdAt": "2022-03-29T18:21:04.579879",
+        "commentCnt": 2
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목4",
+        "content": "내용4",
+        "createdAt": "2022-03-29T18:21:03.917011",
+        "commentCnt": 2
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목2",
+        "content": "내용2",
+        "createdAt": "2022-03-29T18:18:55.394366",
+        "commentCnt": 0
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목2",
+        "content": "내용2",
+        "createdAt": "2022-03-29T18:18:54.838808",
+        "commentCnt": 0
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목2",
+        "content": "내용2",
+        "createdAt": "2022-03-29T18:18:54.313126",
+        "commentCnt": 0
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목",
+        "content": "내용",
+        "createdAt": "2022-03-29T18:16:53.011841",
+        "commentCnt": 0
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목",
+        "content": "내용",
+        "createdAt": "2022-03-29T18:16:52.695686",
+        "commentCnt": 0
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목",
+        "content": "내용",
+        "createdAt": "2022-03-29T18:16:52.504197",
+        "commentCnt": 0
+    },
+    {
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목",
+        "content": "내용",
+        "createdAt": "2022-03-29T18:16:52.229366",
+        "commentCnt": 0
+    }
+]
+```
+
+---
+## 1-8. 사용자가 작성한 댓글목록
+
+- 사용자가 작성한 댓글 목록을 가져온다.
+
+### URL
+
+- `PUT /api/user/comments`
+
+### Request
+
+- none
+
+### Response
+
+- 성공(200)
+
+
+```json
+[
+    {
+        "postId": 4,
+        "commentData": {
+            "commentId": 16,
+            "profileUrl": null,
+            "nickname": "updatedNickname",
+            "content": "댓글",
+            "createdAt": "2022-03-29T18:27:15.929547"
+        }
+    },
+    {
+        "postId": 2,
+        "commentData": {
+            "commentId": 15,
+            "profileUrl": null,
+            "nickname": "updatedNickname",
+            "content": "댓글",
+            "createdAt": "2022-03-29T18:27:13.390888"
+        }
+    },
+    {
+        "postId": 2,
+        "commentData": {
+            "commentId": 14,
+            "profileUrl": null,
+            "nickname": "updatedNickname",
+            "content": "댓글",
+            "createdAt": "2022-03-29T18:27:12.683706"
+        }
+    },
+    {
+        "postId": 1,
+        "commentData": {
+            "commentId": 13,
+            "profileUrl": null,
+            "nickname": "updatedNickname",
+            "content": "댓글",
+            "createdAt": "2022-03-29T18:27:09.955405"
+        }
+    }
+]
+```
+
+---
+
+
 
 # 2. Category
 
