@@ -1329,7 +1329,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
  
 ---
 
-## 4-4. 댓글 수정
+## 5-2. 댓글 수정
 
 - 작성자만 수정이 가능하다.
 
@@ -1344,6 +1344,24 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
     "content": "수정수정수정"
 }    
 ```
+
+### Response
+
+- 성공(200)
+
+---
+
+## 5-3. 댓글 삭제
+
+- 작성자뿐만 아니라 운영진도 삭제 가능하다.
+
+### URL
+
+- `DELETE api/comment/{commentId}/?clubId={clubId}`
+
+### Request
+
+- None
 
 ### Response
 
