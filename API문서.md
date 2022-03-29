@@ -1300,7 +1300,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 ```json
 {
     "postDto": {
-        "postId": 44L,
+        "postId": 44,
         "profileUrl": null,
         "nickname": "updatedNickname",
         "title": "제목4",
