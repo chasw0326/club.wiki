@@ -193,7 +193,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ---
 
-## 1-6. 사용자의 정보 조회
+## 1-6. 사용자의 정보 수정
 
 - 회원변경화면에 보내줄 정보들
 
