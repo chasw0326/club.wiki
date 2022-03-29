@@ -1278,3 +1278,75 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 - 성공(200)
 
 ---
+
+# 5. Comment
+
+## 5-1. 댓글 가져오기
+
+- 글을 누르면 누른 글과 글에 딸린 댓글들을 가져옵니다.
+
+### URL
+
+- `localhost:8080/api/comment?postId={postId}`
+
+### Request
+   
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "postDto": {
+        "postId": 44L,
+        "profileUrl": null,
+        "nickname": "updatedNickname",
+        "title": "제목4",
+        "content": "내용4",
+        "createdAt": "2022-03-29T18:21:04.579879",
+        "commentCnt": 2
+    },
+    "commentData": [
+        {
+            "commentId": 9,
+            "profileUrl": null,
+            "nickname": "테스트닉네임",
+            "content": "댓글",
+            "createdAt": "2022-03-29T18:26:45.015545"
+        },
+        {
+            "commentId": 10,
+            "profileUrl": null,
+            "nickname": "테스트닉네임",
+            "content": "댓글",
+            "createdAt": "2022-03-29T18:26:56.183985"
+        }
+    ]
+}
+```
+ 
+---
+
+## 4-4. 댓글 수정
+
+- 작성자만 수정이 가능하다.
+
+### URL
+
+- `PUT api/comment/{commentId}`
+
+### Request
+
+```json    
+{
+    "content": "수정수정수정"
+}    
+```
+
+### Response
+
+- 성공(200)
+
+---
