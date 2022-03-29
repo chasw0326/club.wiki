@@ -162,6 +162,37 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ---
 
+## 1-5. 사용자의 정보 조회
+
+- 회원변경화면에 보내줄 정보들
+
+### URL
+
+- `GET /api/users/not-joined-club`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+[
+    {
+        "email": "testing@naver.com",
+        "name": "홍길동",
+        "nickname": "testNickname",
+        "introduction": "안녕하세요",
+        "university": "한국대학교"
+    }
+]
+```
+- email은 바꿀수 없게 ReadOnly로 처리해주세요
+
+---
+
 # 2. Category
 
 ## 2-1. 카테고리 목록 조회
