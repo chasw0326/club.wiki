@@ -1240,7 +1240,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ## 4-3. 동아리 글 수정
 
-- 글 작성자만 수정이 가능하다.
+- 작성자만 수정이 가능하다.
 
 ### URL
 
@@ -1261,9 +1261,9 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ---
 
-## 4-3. 동아리 글 수정
+## 4-4. 동아리 글 삭제
 
-- 글 작성자만 수정이 가능하다.
+- 작성자뿐만 아니라 운영자도 글 삭제가 가능하다.
 
 ### URL
 
