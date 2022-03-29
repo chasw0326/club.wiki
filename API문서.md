@@ -1248,6 +1248,11 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ### Request
 
+| param    | type         | required | description                          |
+|----------|--------------|----------|------------------------------------|
+| title  | string       | true     | 수정할 제목                            |
+| content  | string       | true     | 수정할 내용                        |
+
 ```json    
 {
     "title": "수정제목",
@@ -1339,6 +1344,10 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ### Request
 
+| param    | type         | required | description                          |
+|----------|--------------|----------|------------------------------------|
+| content  | string       | true     | 내용                            |
+
 ```json    
 {
     "content": "수정수정수정"
@@ -1360,6 +1369,12 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 - `POST api/comment`
 
 ### Request
+
+| param    | type         | required | description                                         |
+|----------|--------------|----------|------------------------------------|
+| postId   | Long         | true     | 글Id                |
+| content  | string       | true     | 내용                            |
+
 
 ```json    
 {
