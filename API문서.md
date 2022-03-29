@@ -168,7 +168,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ### URL
 
-- `GET /api/users/not-joined-club`
+- `GET /api/users/`
 
 ### Request
 
@@ -190,6 +190,42 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 ]
 ```
 - email은 바꿀수 없게 ReadOnly로 처리해주세요
+
+---
+
+## 1-6. 사용자의 정보 조회
+
+- 회원변경화면에 보내줄 정보들
+
+### URL
+
+- `PUT /api/users/`
+
+### Request
+
+### Request
+
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| name         | body | true     | 이름                 |
+| nickname     | body | true     | 닉네임 (영어랑 숫자 혼합|
+| university   | body | true     | 대학교          |
+| introduction | body | true     | 자기소개          |
+
+```json
+[
+    {
+        "name": "홍길동",
+        "nickname": "updatedNickname",
+        "introduction": "안녕하세요",
+        "university": "한국대학교"
+    }
+]
+```
+
+### Response
+
+- 성공(200)
 
 ---
 
