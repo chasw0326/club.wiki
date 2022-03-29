@@ -168,7 +168,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ### URL
 
-- `GET /api/users/`
+- `GET /api/user/`
 
 ### Request
 
@@ -199,9 +199,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ### URL
 
-- `PUT /api/users/`
-
-### Request
+- `PUT /api/user/`
 
 ### Request
 
@@ -228,6 +226,60 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 - 성공(200)
 
 ---
+
+## 1-7. 사용자의 비밀번호 변경화면
+
+- 비밀번호 변경화면에 보내줄 정보들
+
+### URL
+
+- `GET /api/user/password`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+[
+    {
+        "nickname": "updatedNickname",
+        "profileUrl": "UrlPath"
+    }
+]
+```
+
+---
+
+## 1-7. 사용자의 비밀번호 변경
+
+- 비밀번호를 변경한다.
+
+### URL
+
+- `PUT /api/user/password`
+
+### Request
+
+```json
+[
+    {
+        "oldPw": "abcABC123!@#",
+        "newPw": "ABCabc123!@#",
+        "checkPw": "ABCabc123!@#",
+    }
+]
+```
+
+### Response
+
+- 성공(200)
+
+---
+
 
 # 2. Category
 
