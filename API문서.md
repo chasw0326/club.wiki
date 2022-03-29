@@ -58,6 +58,8 @@
 ```text
 eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI5QG5hdmVyLmNvbSJ9.nN_yyOcOwLncc-OHPMRBXdngtTHaOdEJulG5_HHKRq0
 ```
+localStorage에 담아서 다음 요청보터 Authorization에 Bearer Token으로 보내주세요.
+
 ---
 
 ## 1-3. 사용자의 가입 동아리 조회
