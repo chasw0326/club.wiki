@@ -1287,7 +1287,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ### URL
 
-- `localhost:8080/api/comment?postId={postId}`
+- `Get api/comment?postId={postId}`
 
 ### Request
    
@@ -1351,7 +1351,30 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ---
 
-## 5-3. 댓글 삭제
+## 5-3. 댓글 작성
+
+- 글에 댓글을 작성한다.
+
+### URL
+
+- `POST api/comment`
+
+### Request
+
+```json    
+{
+    "postId": 46,
+    "content": "댓글내용"
+}    
+```
+
+### Response
+
+- 성공(200)
+
+---
+
+## 5-4. 댓글 삭제
 
 - 작성자뿐만 아니라 운영진도 삭제 가능하다.
 
