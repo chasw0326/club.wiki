@@ -60,6 +60,12 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 ```
 - localStorage에 담아서 다음 요청보터 Authorization에 Bearer Token으로 보내주세요.
 
+```code
+const accessToken = localStorage.getItem("ACCESS_TOKEN");
+  if (accessToken && accessToken !== null) {
+    headers.append("Authorization", "Bearer " + accessToken);
+  }
+```
 ---
 
 ## 1-3. 사용자의 가입 동아리 조회
@@ -168,7 +174,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ### URL
 
-- `GET /api/user/`
+- `GET /api/user`
 
 ### Request
 
@@ -179,15 +185,15 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 - 성공(200)
 
 ```json
-[
-    {
-        "email": "testing@naver.com",
-        "name": "홍길동",
-        "nickname": "testNickname",
-        "introduction": "안녕하세요",
-        "university": "한국대학교"
-    }
-]
+
+{
+    "email": "testing@naver.com",
+    "name": "홍길동",
+    "nickname": "testNickname",
+    "introduction": "안녕하세요",
+    "university": "한국대학교"
+}
+
 ```
 - email은 바꿀수 없게 ReadOnly로 처리해주세요
 
@@ -211,14 +217,14 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 | introduction | body | true     | 자기소개          |
 
 ```json
-[
-    {
-        "name": "홍길동",
-        "nickname": "updatedNickname",
-        "introduction": "안녕하세요",
-        "university": "한국대학교"
-    }
-]
+
+{
+    "name": "홍길동",
+    "nickname": "updatedNickname",
+    "introduction": "안녕하세요",
+    "university": "한국대학교"
+}
+
 ```
 
 ### Response
@@ -227,9 +233,9 @@ eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI
 
 ---
 
-## 1-7. 사용자의 비밀번호 변경화면
+## 1-7. 사용자의 내 정보 화면
 
-- 비밀번호 변경화면에 보내줄 정보들
+- 내 정보 화면에 보내줄 사진경로와 username
 
 ### URL
 
