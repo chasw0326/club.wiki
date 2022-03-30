@@ -6,7 +6,7 @@
 
 ### URL
 
-- `GET /auth/signup`
+- `POST /auth/signup`
 
 ### Request
 
