@@ -1178,7 +1178,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `POST api/post/?clubId={clubId}`
+- `POST api/post?clubId={clubId}`
 
 ### Request
 
@@ -1207,7 +1207,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `GET api/post/?clubId={clubId}`
+- `GET api/post?clubId={clubId}`
 
 ### Request
 
@@ -1256,7 +1256,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `PUT api/post/{postId}/?clubId={clubId}`
+- `PUT api/post/{postId}?clubId={clubId}`
 
 ### Request
 
@@ -1284,7 +1284,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `DELETE api/post/{postId}/?clubId={clubId}`
+- `DELETE api/post/{postId}?clubId={clubId}`
 
 ### Request
 
@@ -1407,7 +1407,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `DELETE api/comment/{commentId}/?clubId={clubId}`
+- `DELETE api/comment/{commentId}?clubId={clubId}`
 
 ### Request
 
