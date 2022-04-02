@@ -266,18 +266,16 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `PUT /api/user/password`
+- `POST /api/user/password`
 
 ### Request
 
 ```json
-[
     {
         "oldPw": "abcABC123!@#",
         "newPw": "ABCabc123!@#",
         "checkPw": "ABCabc123!@#",
     }
-]
 ```
 
 ### Response
@@ -292,7 +290,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `PUT /api/user/posts`
+- `GET /api/user/posts`
 
 ### Request
 
@@ -395,7 +393,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `PUT /api/user/comments`
+- `GET /api/user/comments`
 
 ### Request
 
@@ -410,6 +408,8 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 [
     {
         "postId": 4,
+        "postTitle" : "4번 제목",
+        "postContent" : "4번내용",
         "commentData": {
             "commentId": 16,
             "profileUrl": null,
@@ -420,6 +420,8 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     },
     {
         "postId": 2,
+        "postTitle" : "2번 제목",
+        "postContent" : "2번내용",
         "commentData": {
             "commentId": 15,
             "profileUrl": null,
@@ -430,6 +432,8 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     },
     {
         "postId": 2,
+        "postTitle" : "2번 제목",
+        "postContent" : "2번내용",
         "commentData": {
             "commentId": 14,
             "profileUrl": null,
@@ -440,6 +444,8 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     },
     {
         "postId": 1,
+        "postTitle" : "1번 제목",
+        "postContent" : "1번내용",
         "commentData": {
             "commentId": 13,
             "profileUrl": null,
