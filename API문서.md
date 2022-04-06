@@ -92,7 +92,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "체육 동아리입니다.",
-        "image_url": "",
+        "imageUrl": "",
         "category": 6
     },
     {
@@ -101,7 +101,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "어학 동아리입니다.",
-        "image_url": "",
+        "imageUrl": "",
         "category": 5
     },
     {
@@ -110,7 +110,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "학술/교양 동아리입니다.",
-        "image_url": "",
+        "imageUrl": "",
         "category": 3
     },
     {
@@ -119,7 +119,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "봉사/사회활동 동아리입니다.",
-        "image_url": "",
+        "imageUrl": "",
         "category": 2
     },
     {
@@ -128,7 +128,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "문화/예술/공연 동아리입니다.",
-        "image_url": "",
+        "imageUrl": "",
         "category": 1
     }
 ]
@@ -160,7 +160,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "창업/취업 동아리입니다.",
-        "image_url": "",
+        "imageUrl": "",
         "category": 4
     }
 ]
