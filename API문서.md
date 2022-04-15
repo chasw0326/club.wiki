@@ -696,6 +696,26 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
+- 실패(400), name 또는 description 필드가 없는 경우
+
+```json
+{
+    "exception": "MethodArgumentNotValidException",
+    "errors": {
+        "name": "비어 있을 수 없습니다",
+        "description": "비어 있을 수 없습니다"
+    }
+}
+```
+
+- 실패(400), 존재하지 않는 id인 경우
+
+```json
+{
+    "message": "존재하지 않는 id 입니다."
+}
+```
+
 ---
 
 ## 2-5. 카테고리 삭제
