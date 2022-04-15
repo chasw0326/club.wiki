@@ -735,6 +735,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 - 성공(200)
   - 별도의 Response Body 없음
 
+- 실패(400), 존재하지 않는 id인 경우
+
+```json
+{
+    "message": "삭제하려는 id값이 존재하지 않습니다."
+}
+```
+
 ---
 
 # 3.Club 
