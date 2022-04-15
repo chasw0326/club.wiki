@@ -781,9 +781,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "체육 동아리입니다.",
-        "image_url": null,
+        "imageUrl": null,
         "category": 6,
-        "club_members": 4
+        "clubMembers": 4
     },
     {
         "id": 5,
@@ -791,9 +791,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "어학 동아리입니다.",
-        "image_url": null,
+        "imageUrl": null,
         "category": 5,
-        "club_members": 1
+        "clubMembers": 1
     },
     {
         "id": 4,
@@ -801,9 +801,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "address": "A동",
         "university": "서울사이버대학교",
         "description": "창업/취업 동아리입니다.",
-        "image_url": null,
+        "imageUrl": null,
         "category": 4,
-        "club_members": 1
+        "clubMembers": 1
     }
 ]
 ```
@@ -833,23 +833,23 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     "address": "A동",
     "university": "서울사이버대학교",
     "description": "체육 동아리입니다.",
-    "image_url": null,
+    "imageUrl": null,
     "category": "체육",
     "members": [
         {
-            "join_state": "관리자",
+            "joinState": "관리자",
             "name": "홍길동"
         },
         {
-            "join_state": "운영진",
+            "joinState": "운영진",
             "name": "김철수"
         },
         {
-            "join_state": "일반 회원",
+            "joinState": "일반 회원",
             "name": "전우치"
         },
         {
-            "join_state": "일반 회원",
+            "joinState": "일반 회원",
             "name": "김첨지"
         }
     ]
