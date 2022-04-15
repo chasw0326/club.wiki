@@ -729,7 +729,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ### Response
 
 - 성공(200)
-  - 별도의 Response Body 없음
+
+```
+```
 
 - 실패(400), 존재하지 않는 id인 경우
 
