@@ -965,21 +965,15 @@ List of constraint violations:[
 | address     | body | true    | 대학교 내 동아리 위치       |
 | description | body | true    | 동아리 소개                 |
 | category    | body | true    | 카테고리 id(ex.1,2,3,4,5) |
-| image_url   | body | true    | 동아리 대표 이미지          |
 
 #### Request 예시
 
 ```json
 {
-    "address": "B동"
-}
-
-{
     "name": "문화/예술/공연",
     "address": "B동",
     "description": "동아리 수정 테스트입니다.",
-    "category": 3,
-    "image_url": "this_is_image_url"
+    "category": 3
 }
 ```
 
@@ -994,7 +988,7 @@ List of constraint violations:[
     "address": "B동",
     "university": "서울사이버대학교",
     "description": "동아리 수정 테스트입니다.",
-    "image_url": "this_is_image_url",
+    "imageUrl": "",
     "category": 3
 }
 ```
@@ -1003,7 +997,7 @@ List of constraint violations:[
 
 ```json
 {
-    "동아리 수정 권한이 없습니다."
+   "message": "동아리 수정 권한이 없습니다."
 }
 ```
 
