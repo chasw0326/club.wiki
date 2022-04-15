@@ -1077,7 +1077,17 @@ List of constraint violations:[
 ### Response
 
 - 성공(200)
-  - 별도의 Response Body 없음
+
+```json
+```
+
+- 실패(403)
+
+```json
+{
+   "message": "동아리 삭제 권한이 없습니다."
+}
+```
 
 ---
 
