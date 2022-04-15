@@ -638,7 +638,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
-- 실패(400), name 또는 description 필드가 없는 경우
+- 실패(400), required true 필드가 없는 경우
 
 ```json
 {
@@ -696,7 +696,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
-- 실패(400), name 또는 description 필드가 없는 경우
+- 실패(400), required true 필드가 없는 경우
 
 ```json
 {
