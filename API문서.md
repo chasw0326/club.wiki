@@ -1270,6 +1270,7 @@ List of constraint violations:[
 {
    "message": "이미 동아리 가입신청을 완료한 상태입니다."
 }
+```
 
 ---
 
@@ -1292,7 +1293,17 @@ List of constraint violations:[
 ### Response
 
 - 성공(200)
-  - 별도의 Response Body 없음
+
+```
+```
+
+- 실패(403), 동아리 가입 신청을 했는데 또 신청하는 경우
+
+```json
+{
+   "message": "가입한 동아리가 아니라서 탈퇴할 수 없습니다."
+}
+```
 
 ---
 
