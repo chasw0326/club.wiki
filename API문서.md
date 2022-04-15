@@ -888,6 +888,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
+- 실패(403)
+
+```json
+{
+    "동아리 수정 권한이 없습니다."
+}
+```
+
 ---
 
 ## 3-5. 동아리 삭제
