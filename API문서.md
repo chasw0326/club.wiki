@@ -882,11 +882,8 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 | address     | body | true     | 대학교 내 동아리 위치       |
 | description | body | true     | 동아리 소개                 |
 | category    | body | true     | 카테고리 id(ex.1,2,3,4,5) |
-| image_url   | body | false    | 동아리 대표 이미지          |
 
 #### Request 예시
-
-- imageUrl이 없는 경우
 
 ```json
 {
@@ -894,18 +891,6 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     "address": "A동",
     "description": "뮤지컬을 주로 관람하는 동아리입니다.",
     "category": 1
-}
-```
-
-- imageUrl이 있는 경우
-
-```json
-{
-    "name": "주짓수 동아리",
-    "address": "C동",
-    "description": "주짓수를 하는 동아리입니다.",
-    "category": 6,
-    "image_url": "this-is-image-url"
 }
 ```
 
@@ -920,18 +905,30 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     "address": "A동",
     "university": "서울사이버대학교",
     "description": "뮤지컬을 주로 관람하는 동아리입니다.",
-    "image_url": null,
+    "imageUrl": "",
     "category": 1
 }
+```
 
+- 실패(400), required true 필드가 없는 경우
+
+```json
 {
-    "id": 22,
-    "name": "주짓수 동아리",
-    "address": "C동",
-    "university": "서울사이버대학교",
-    "description": "주짓수를 하는 동아리입니다.",
-    "image_url": "this-is-image-url",
-    "category": 6
+    "exception": "MethodArgumentNotValidException",
+    "errors": {
+        "address": "address 필드에는 빈 값이 허용되지 않습니다.",
+        "name": "name 필드에는 빈 값이 허용되지 않습니다.",
+        "description": "description 필드에는 빈 값이 허용되지 않습니다.",
+        "category": "category 필드에는 빈 값이 허용되지 않습니다."
+    }
+}
+```
+
+- 실패(409, Conflict), 이미 존재하는 클럽인 경우(동아리 명, 대학교 동일)
+
+```json
+{
+    "message": "이미 존재하는 클럽입니다"
 }
 ```
 
