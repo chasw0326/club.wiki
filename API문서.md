@@ -1114,42 +1114,50 @@ List of constraint violations:[
 ```json
 [
     {
-        "user_id": 4,
-        "email": "test3@gmail.com",
-        "name": "테스트3",
-        "nickname": "테스트닉네임",
-        "profile_url": null,
-        "club_id": 6,
-        "join_state_code": 1
+        "userId": 1,
+        "email": "test@gmail.com",
+        "name": "test",
+        "nickname": "testNickname",
+        "profileUrl": null,
+        "clubId": 1,
+        "joinStateCode": 1
     },
     {
-        "user_id": 3,
+        "userId": 3,
         "email": "test2@gmail.com",
         "name": "테스트2",
         "nickname": "테스트닉네임",
-        "profile_url": null,
-        "club_id": 6,
-        "join_state_code": 2
+        "profileUrl": null,
+        "clubId": 6,
+        "joinStateCode": 2
     },
     {
-        "user_id": 2,
+        "userId": 2,
         "email": "test1@gmail.com",
         "name": "테스트1",
         "nickname": "테스트닉네임",
-        "profile_url": null,
-        "club_id": 6,
-        "join_state_code": 3
+        "profileUrl": null,
+        "clubId": 6,
+        "joinStateCode": 3
     },
     {
-        "user_id": 1,
+        "userId": 1,
         "email": "test@gmail.com",
         "name": "테스트",
         "nickname": "테스트닉네임",
-        "profile_url": null,
-        "club_id": 6,
-        "join_state_code": 3
+        "profileUrl": null,
+        "clubId": 6,
+        "joinStateCode": 3
     }
 ]
+```
+
+- 실패(403)
+
+```json
+{
+   "message": "권한이 없습니다."
+}
 ```
 
 ---
