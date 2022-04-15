@@ -1352,7 +1352,7 @@ List of constraint violations:[
 
 ```json
 {
-   "message": "자기 자신은 탈퇴시킬 수 없습니다."
+   "message": "자기 자신은 강퇴시킬 수 없습니다."
 }
 ```
 
