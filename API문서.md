@@ -1400,7 +1400,17 @@ List of constraint violations:[
 ### Response
 
 - 성공(200)
-  - 별도의 Response Body 없음
+
+```
+```
+
+- 실패(403)
+
+```json
+{
+   "message": "권한이 없습니다."
+}
+```
 
 ---
 
@@ -1424,7 +1434,19 @@ List of constraint violations:[
 ### Response
 
 - 성공(200)
-  - 별도의 Response Body 없음
+
+```
+```
+
+- 실패(403)
+
+```json
+{
+   "message": "권한이 없습니다."
+}
+```
+
+---
 
 # 4. Post 
 
