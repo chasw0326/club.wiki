@@ -32,7 +32,7 @@
     - [가입신청 승인 (PUT /api/clubs/{clubId}/member/{userId})](#3-12-가입신청-승인)
     - [동아리 운영진으로 변경 (PUT /api/clubs/{clubId}/manager/{userId})](#3-13-동아리-운영진으로-변경)
     - [동아리 마스터 변경 (PUT /api/clubs/{clubId}/master/{userId})](#3-14-동아리-마스터-변경)
-1. [Post](#Ranking)
+1. [Post](#4-post)
     - [동아리 게시판 글 작성 (POST api/post?clubId={clubId})](#4-1-동아리-게시판-글-작성)
     - [동아리 글 조회 (GET api/post?clubId={clubId})](#4-2-동아리-글-조회)
     - [동아리 글 수정 (PUT api/post/{postId}?clubId={clubId})](#4-3-동아리-글-수정)
@@ -745,7 +745,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-# 3.Club 
+# 3. Club 
 
 ## 3-1.동아리 조회
 
