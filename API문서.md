@@ -161,15 +161,6 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
         "category": 3
     },
     {
-        "id": 2,
-        "name": "봉사/사회활동1",
-        "address": "A동",
-        "university": "서울사이버대학교",
-        "description": "봉사/사회활동 동아리입니다.",
-        "imageUrl": "",
-        "category": 2
-    },
-    {
         "id": 1,
         "name": "문화/예술/공연1",
         "address": "A동",
@@ -201,6 +192,15 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 [
+    {
+        "id": 2,
+        "name": "봉사/사회활동1",
+        "address": "A동",
+        "university": "서울사이버대학교",
+        "description": "봉사/사회활동 동아리입니다.",
+        "imageUrl": "",
+        "category": 2
+    },
     {
         "id": 4,
         "name": "창업/취업1",
