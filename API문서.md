@@ -811,6 +811,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ## 3-2. 동아리 상세정보 조회
 
 - 동아리 상세 정보를 반환한다.
+  - 동아리 멤버(members) 정보는 마스터, 운영진만 포함해서 최대 10명까지만 보여줌
 
 ### URL
 
@@ -826,29 +827,25 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 {
-    "id": 6,
-    "name": "체육1",
+    "id": 1,
+    "name": "문화/예술/공연1",
     "address": "A동",
     "university": "서울사이버대학교",
-    "description": "체육 동아리입니다.",
+    "description": "문화/예술/공연 동아리입니다.",
     "imageUrl": null,
-    "category": "체육",
+    "category": "문화/예술/공연",
     "members": [
         {
             "joinState": "관리자",
-            "name": "홍길동"
+            "name": "test"
         },
         {
             "joinState": "운영진",
-            "name": "김철수"
+            "name": "test13"
         },
         {
-            "joinState": "일반 회원",
-            "name": "전우치"
-        },
-        {
-            "joinState": "일반 회원",
-            "name": "김첨지"
+            "joinState": "운영진",
+            "name": "test11"
         }
     ]
 }
