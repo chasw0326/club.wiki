@@ -1336,7 +1336,25 @@ List of constraint violations:[
 ### Response
 
 - 성공(200)
-  - 별도의 Response Body 없음
+
+```
+```
+
+- 실패(403)
+
+```json
+{
+   "message": "권한이 없습니다."
+}
+```
+
+- 실패(403), 자기 자신은 강퇴 불가능
+
+```json
+{
+   "message": "자기 자신은 탈퇴시킬 수 없습니다."
+}
+```
 
 ---
 
