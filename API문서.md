@@ -1185,33 +1185,41 @@ List of constraint violations:[
 ```json
 [
     {
-        "user_id": 4,
+        "userId": 4,
+        "email": "test4@gmail.com",
+        "name": "test13",
+        "nickname": "testNickname4",
+        "profileUrl": null,
+        "clubId": 1,
+        "joinStateCode": 4
+    },
+    {
+        "userId": 3,
         "email": "test3@gmail.com",
-        "name": "테스트3",
-        "nickname": "테스트닉네임",
-        "profile_url": null,
-        "club_id": 1,
-        "join_state_code": 4
+        "name": "test12",
+        "nickname": "testNickname3",
+        "profileUrl": null,
+        "clubId": 1,
+        "joinStateCode": 4
     },
     {
-        "user_id": 3,
+        "userId": 2,
         "email": "test2@gmail.com",
-        "name": "테스트2",
-        "nickname": "테스트닉네임",
-        "profile_url": null,
-        "club_id": 1,
-        "join_state_code": 4
-    },
-    {
-        "user_id": 2,
-        "email": "test1@gmail.com",
-        "name": "테스트1",
-        "nickname": "테스트닉네임",
-        "profile_url": null,
-        "club_id": 1,
-        "join_state_code": 4
+        "name": "test11",
+        "nickname": "testNickname2",
+        "profileUrl": null,
+        "clubId": 1,
+        "joinStateCode": 4
     }
 ]
+```
+
+- 실패(403)
+
+```json
+{
+   "message": "권한이 없습니다."
+}
 ```
 
 ---
@@ -1236,7 +1244,32 @@ List of constraint violations:[
 ### Response
 
 - 성공(200)
-  - 별도의 Response Body 없음
+
+```
+```
+
+- 실패(400)
+
+```json
+{
+   "message": "존재하지 않는 클럽입니다."
+}
+```
+
+- 실패(403), 이미 동아리 회원인 경우
+
+```json
+{
+   "message": "이미 가입한 동아리입니다."
+}
+```
+
+- 실패(403), 동아리 가입 신청을 했는데 또 신청하는 경우
+
+```json
+{
+   "message": "이미 동아리 가입신청을 완료한 상태입니다."
+}
 
 ---
 
