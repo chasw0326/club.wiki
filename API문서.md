@@ -664,20 +664,12 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 | param       | type | required | description   |
 |-------------|------|----------|---------------|
-| name        | body | false    | 카테고리명    |
-| description | body | false    | 카테고리 설명 |
+| name        | body | true     | 카테고리명    |
+| description | body | true     | 카테고리 설명 |
 
 #### Request 예시
 
 ```json
-{
-    "name": "코딩"
-}
-
-{
-    "description": "코딩 관련 동아리입니다."
-}
-
 {
     "name": "코딩",
     "description": "코딩 관련 동아리입니다."
@@ -700,10 +692,12 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 {
-    "exception": "MethodArgumentNotValidException",
-    "errors": {
-        "name": "비어 있을 수 없습니다",
-        "description": "비어 있을 수 없습니다"
+    "message": {
+        "exception": "MethodArgumentNotValidException",
+        "errors": {
+            "name": "비어 있을 수 없습니다",
+            "description": "비어 있을 수 없습니다"
+        }
     }
 }
 ```
@@ -996,12 +990,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 {
-    "exception": "MethodArgumentNotValidException",
-    "errors": {
-        "address": "비어 있을 수 없습니다",
-        "name": "비어 있을 수 없습니다",
-        "description": "비어 있을 수 없습니다",
-        "category": "널이어서는 안됩니다"
+    "message": {
+        "exception": "MethodArgumentNotValidException",
+        "errors": {
+            "address": "비어 있을 수 없습니다",
+            "name": "비어 있을 수 없습니다",
+            "description": "비어 있을 수 없습니다",
+            "category": "널이어서는 안됩니다"
+        }
     }
 }
 ```
