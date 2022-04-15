@@ -17,7 +17,7 @@
     - [카테고리 생성 (POST /api/category)](#2-3-카테고리-생성)
     - [카테고리 수정 (PUT /api/category/{id}](#2-4-카테고리-수정)
     - [카테고리 삭제 (DELETE /api/category/{id})](#2-5-카테고리-삭제)
-1. [Club](#3club)
+1. [Club](#3-club)
     - [동아리 조회 (GET /api/clubs)](#3-1동아리-조회)
     - [동아리 상세정보 조회 (GET /api/clubs/{clubId})](#3-2-동아리-상세정보-조회)
     - [동아리 생성 (POST /api/clubs)](#3-3-동아리-생성)
