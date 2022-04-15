@@ -993,6 +993,20 @@ List of constraint violations:[
 }
 ```
 
+- 실패(400), required true 필드가 없는 경우
+
+```json
+{
+    "exception": "MethodArgumentNotValidException",
+    "errors": {
+        "address": "비어 있을 수 없습니다",
+        "name": "비어 있을 수 없습니다",
+        "description": "비어 있을 수 없습니다",
+        "category": "널이어서는 안됩니다"
+    }
+}
+```
+
 - 실패(403)
 
 ```json
