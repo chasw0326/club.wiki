@@ -914,12 +914,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 {
-    "exception": "MethodArgumentNotValidException",
-    "errors": {
-        "address": "address 필드에는 빈 값이 허용되지 않습니다.",
-        "name": "name 필드에는 빈 값이 허용되지 않습니다.",
-        "description": "description 필드에는 빈 값이 허용되지 않습니다.",
-        "category": "category 필드에는 빈 값이 허용되지 않습니다."
+    "message": {
+        "exception": "MethodArgumentNotValidException",
+        "errors": {
+            "address": "address 필드에는 빈 값이 허용되지 않습니다.",
+            "name": "name 필드에는 빈 값이 허용되지 않습니다.",
+            "description": "description 필드에는 빈 값이 허용되지 않습니다.",
+            "category": "category 필드에는 빈 값이 허용되지 않습니다."
+        }
     }
 }
 ```
@@ -928,10 +930,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 {
-Validation failed for classes [com.example.club_project.domain.Club] during persist time for groups [javax.validation.groups.Default, ]
-List of constraint violations:[
-	ConstraintViolationImpl{interpolatedMessage='사이즈를 확인하세요.', propertyPath=name, rootBeanClass=class com.example.club_project.domain.Club, messageTemplate='사이즈를 확인하세요.'}
-]
+    "message": "Validation failed for classes [com.example.club_project.domain.Club] during persist time for groups [javax.validation.groups.Default, ]\nList of constraint violations:[\n\tConstraintViolationImpl{interpolatedMessage='사이즈를 확인하세요.', propertyPath=name, rootBeanClass=class com.example.club_project.domain.Club, messageTemplate='사이즈를 확인하세요.'}\n]"
 }
 ```
 
