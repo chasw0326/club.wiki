@@ -856,6 +856,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
+- 실패(400), 존재하지 않는 id인 경우
+
+```json
+{
+    "message": "존재하지 않는 클럽입니다."
+}
+```
+
 ---
 
 ## 3-3. 동아리 생성
