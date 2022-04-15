@@ -912,18 +912,15 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### Request
 
-| param       | type | required | description                 |
-|-------------|------|----------|-----------------------------|
-| image_url   | body | true     | 동아리 대표 이미지          |
+- Content-type: `image/png`, `image/jpeg`, `image/jpg` 등 `image/**`만 지원
+
+| param       | type      | required | description                 |
+|-------------|-----------|----------|-----------------------------|
+| clubImage   | image     | true     | 동아리 대표 이미지          |
 
 #### Request 예시
 
-```json
-{
-    "address": "B동"
-}
-
-```
+![스크린샷 2022-04-15 오후 4 06 38](https://user-images.githubusercontent.com/75410527/163536526-d7452506-98d6-489d-b76d-b095956e9c85.png)
 
 ### Response
 
@@ -936,7 +933,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 {
-    "동아리 수정 권한이 없습니다."
+    "동아리 이미지 수정 권한이 없습니다."
 }
 ```
 
