@@ -592,6 +592,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
+- 실패(400), 존재하지 않는 id인 경우
+
+```json
+{
+    "message": "존재하지 않는 id 입니다."
+}
+```
+
 ---
 
 ## 2-3. 카테고리 생성
