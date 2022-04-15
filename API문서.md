@@ -1052,7 +1052,7 @@ List of constraint violations:[
 
 ```json
 {
-    "동아리 이미지 수정 권한이 없습니다."
+   "message": "동아리 이미지 수정 권한이 없습니다."
 }
 ```
 
