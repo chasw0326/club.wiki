@@ -1235,7 +1235,7 @@ List of constraint violations:[
 
 ### URL
 
-- `POST api/clubs/{clubId}/member`
+- `POST /api/clubs/{clubId}/member`
 
 ### Request
 
@@ -1284,7 +1284,7 @@ List of constraint violations:[
 
 ### URL
 
-- `DELETE api/clubs/{clubId}/member`
+- `DELETE /api/clubs/{clubId}/member`
 
 ### Request
 
@@ -1327,7 +1327,7 @@ List of constraint violations:[
 
 ### URL
 
-- `DELETE api/clubs/{clubId}/member/{userId}`
+- `DELETE /api/clubs/{clubId}/member/{userId}`
 
 ### Request
 
@@ -1368,7 +1368,7 @@ List of constraint violations:[
 
 ### URL
 
-- `PUT api/clubs/{clubId}/member/{userId}`
+- `PUT /api/clubs/{clubId}/member/{userId}`
 
 ### Request
 
@@ -1401,7 +1401,7 @@ List of constraint violations:[
 
 ### URL
 
-- `PUT api/clubs/{clubId}/manager/{userId}`
+- `PUT /api/clubs/{clubId}/manager/{userId}`
 
 ### Request
 
@@ -1443,7 +1443,7 @@ List of constraint violations:[
 
 ### URL
 
-- `PUT api/clubs/{clubId}/master/{userId}`
+- `PUT /api/clubs/{clubId}/master/{userId}`
 
 ### Request
 
