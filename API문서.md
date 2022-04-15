@@ -644,6 +644,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 {
     "exception": "MethodArgumentNotValidException",
     "errors": {
+        "name": "비어 있을 수 없습니다",
         "description": "비어 있을 수 없습니다"
     }
 }
