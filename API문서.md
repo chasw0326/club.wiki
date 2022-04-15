@@ -920,7 +920,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 #### Request 예시
 
-![스크린샷 2022-04-15 오후 4 06 38](https://user-images.githubusercontent.com/75410527/163536526-d7452506-98d6-489d-b76d-b095956e9c85.png)
+<img width="1254" alt="스크린샷 2022-04-15 오후 4 08 28" src="https://user-images.githubusercontent.com/75410527/163537327-353376ba-3dfb-469c-abd6-54274a720a12.png">
 
 ### Response
 
