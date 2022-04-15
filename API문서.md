@@ -924,6 +924,17 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
+- 실패(400), 유효성 검사를 통과하지 못한 경우
+
+```json
+{
+Validation failed for classes [com.example.club_project.domain.Club] during persist time for groups [javax.validation.groups.Default, ]
+List of constraint violations:[
+	ConstraintViolationImpl{interpolatedMessage='사이즈를 확인하세요.', propertyPath=name, rootBeanClass=class com.example.club_project.domain.Club, messageTemplate='사이즈를 확인하세요.'}
+]
+}
+```
+
 - 실패(409, Conflict), 이미 존재하는 클럽인 경우(동아리 명, 대학교 동일)
 
 ```json
