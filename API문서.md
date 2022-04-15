@@ -850,11 +850,11 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 | param       | type | required | description                 |
 |-------------|------|----------|-----------------------------|
-| name        | body | false    | 동아리명                    |
-| address     | body | false    | 대학교 내 동아리 위치       |
-| description | body | false    | 동아리 소개                 |
-| category    | body | false    | 카테고리 id(ex.1,2,3,4,5) |
-| image_url   | body | false    | 동아리 대표 이미지          |
+| name        | body | true    | 동아리명                    |
+| address     | body | true    | 대학교 내 동아리 위치       |
+| description | body | true    | 동아리 소개                 |
+| category    | body | true    | 카테고리 id(ex.1,2,3,4,5) |
+| image_url   | body | true    | 동아리 대표 이미지          |
 
 #### Request 예시
 
@@ -898,7 +898,51 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-5. 동아리 삭제
+## 3-5. 동아리 이미지 수정
+
+- 동아리 이미지 정보를 수정할 수 있다.
+
+#### 제약사항
+
+- 동아리 마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `PUT /api/clubs/image/{clubId}`
+
+### Request
+
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| image_url   | body | true     | 동아리 대표 이미지          |
+
+#### Request 예시
+
+```json
+{
+    "address": "B동"
+}
+
+```
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+- 실패(403)
+
+```json
+{
+    "동아리 수정 권한이 없습니다."
+}
+```
+
+---
+
+## 3-6. 동아리 삭제
 
 - 동아리를 삭제할 수 있다.
 
@@ -921,7 +965,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-6. 동아리 가입자 목록 조회
+## 3-7. 동아리 가입자 목록 조회
 
 - 클럽에 가입한 사용자 목록을 반환한다.
 
@@ -984,7 +1028,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-7. 동아리 가입 신청자 목록 조회
+## 3-8. 동아리 가입 신청자 목록 조회
 
 - 클럽에 가입신청을 한 사용자 목록을 반환한다.
 
@@ -1038,7 +1082,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-8. 동아리 가입 신청
+## 3-9. 동아리 가입 신청
 
 - 동아리 가입신청을 할 수 있다.
 
@@ -1062,7 +1106,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-9. 동아리 탈퇴
+## 3-10. 동아리 탈퇴
 
 - 동아리를 탈퇴할 수 있다.
 
@@ -1085,7 +1129,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-10. 동아리 강퇴
+## 3-11. 동아리 강퇴
 
 - userId에 해당하는 사용자를 동아리에서 탈퇴시킬 수 있다.
 - 운영진은 멤버만 탈퇴시킬 수 있다.
@@ -1110,7 +1154,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-11. 가입신청 승인
+## 3-12. 가입신청 승인
 
 - userId에 해당하는 사용자를 동아리 멤버로 변경한다. 
 
@@ -1133,7 +1177,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-12. 동아리 운영진으로 변경
+## 3-13. 동아리 운영진으로 변경
 
 - userId에 해당하는 사용자를 동아리 운영진으로 변경한다. 
 
@@ -1156,7 +1200,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-13. 동아리 마스터 변경
+## 3-14. 동아리 마스터 변경
 
 - 동아리 마스터(관리자)를 userId에 해당하는 사용자로 변경한다 
 
