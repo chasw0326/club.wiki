@@ -7,7 +7,6 @@
     - ~~사용자 정의 예외~~
     - ~~GlobalExceptionHandler로 구성~~
     - ~~ResponseEntity로 던질것~~
-1. 메시지 관리 방식 단일화(MessageSource)
 1. ~~로그백 적용~~
 1. 유효성 검사 방식
 1. ~~DTO 사용 방식 통일~~
