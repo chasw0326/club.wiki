@@ -1,5 +1,6 @@
 ## Index
 
+1. [API 공통 사항](#0-api-공통-사항)
 1. [User](#1-user)
     - [회원가입 (POST /auth/signup)](#1-1-회원가입)
     - [로그인 (POST /auth/signin)](#1-2-로그인)
@@ -44,6 +45,10 @@
     - [댓글 삭제 (DELETE api/comment/{commentId}?clubId={clubId})](#5-4-댓글-삭제)
 
 ---
+
+# 0. API 공통 사항
+
+- 페이징
 
 # 1. User 
 
