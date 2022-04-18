@@ -57,6 +57,13 @@
 
 - `/api/clubs?page=2&size=2`
 
+#### 페이징 처리가 되어 있는 API
+
+- [동아리 조회 (GET /api/clubs)](#3-1동아리-조회)
+- [사용자가 작성한 글 목록 (GET /api/user/posts)](#1-8-사용자가-작성한-글-목록)
+- [사용자가 작성한 댓글목록 (GET /api/user/comments)](#1-8-사용자가-작성한-댓글목록)
+- [동아리 글 조회 (GET api/post?clubId={clubId})](#4-2-동아리-글-조회)
+
 # 1. User 
 
 ## 1-1. 회원가입
