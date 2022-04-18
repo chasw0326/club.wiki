@@ -1,6 +1,7 @@
 ## Index
 
 1. [API 공통 사항](#0-api-공통-사항)
+    - [페이징 처리](#페이징)
 1. [User](#1-user)
     - [회원가입 (POST /auth/signup)](#1-1-회원가입)
     - [로그인 (POST /auth/signin)](#1-2-로그인)
@@ -48,7 +49,13 @@
 
 # 0. API 공통 사항
 
-- 페이징
+## 페이징
+
+- 페이징 옵션이 필요한 경우 `page`, `size`를 추가 paramter로 전달한다.
+
+#### Request 예시
+
+- `/api/clubs?page=2&size=2`
 
 # 1. User 
 
@@ -753,6 +760,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ## 3-1.동아리 조회
 
 - 사용자가 등록한 대학교와 같은 대학교에 있는 동아리 목록을 반환한다.
+- `페이징 옵션 O` (기본 페이징 사이즈 20)
 
 ### URL
 
