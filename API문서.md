@@ -45,6 +45,46 @@
     - [댓글 작성 (POST api/comment)](#5-3-댓글-작성)
     - [댓글 삭제 (DELETE api/comment/{commentId}?clubId={clubId})](#5-4-댓글-삭제)
 
+| 대분류   | 기능                          | method | URI                                  |
+|----------|-------------------------------|--------|--------------------------------------|
+| User     | [회원가입](#1-1-회원가입)                      | POST   | /auth/signup                         |
+|          | [로그인](#1-2-로그인)                        | POST   | /api/auth/logout                     |
+|          | [사용자의 가입 동아리 조회](#1-3-사용자의-가입-동아리-조회)     | GET    | /api/users/joined-club               |
+|          | [사용자의 가입신청 동아리 조회](#1-4-사용자의-가입신청-동아리-조회) | GET    | /api/users/not-joined-club           |
+|          | [사용자의 정보 조회](#1-5-사용자의-정보-조회)            | GET    | /api/user                            |
+|          | [사용자의 정보 수정](#1-6-사용자의-정보-수정)            | PUT    | /api/user                            |
+|          | [사용자의 내 정보 화면](#1-7-사용자의-내-정보-화면)         | GET    | /api/user/password                   |
+|          | [사용자의 비밀번호 변경](#1-7-사용자의-비밀번호-변경)        | POST   | /api/user/password                   |
+|          | [사용자가 작성한 글 목록](#1-8-사용자가-작성한-글-목록)       | GET    | /api/user/posts                      |
+|          | [사용자가 작성한 댓글목록](#1-8-사용자가-작성한-댓글목록)      | GET    | /api/user/comments                   |
+| Category | [카테고리 목록 조회](#2-1-카테고리-목록-조회)            | GET    | /api/category                        |
+|          | [카테고리 조회](#2-2-카테고리-조회)                 | GET    | /api/category/{id}                   |
+|          | [카테고리 생성](#2-3-카테고리-생성)                 | POST   | /api/category                        |
+|          | [카테고리 수정](#2-4-카테고리-수정)                 | PUT    | /api/category/{id}                   |
+|          | [카테고리 삭제](#2-5-카테고리-삭제)                 | DELETE | /api/category/{id}                   |
+| Club     | [동아리 조회](#3-1동아리-조회)                   | GET    | /api/clubs                           |
+|          | [동아리 상세정보 조회](#3-2-동아리-상세정보-조회)          | GET    | /api/clubs/{clubId}                  |
+|          | [동아리 생성](#3-3-동아리-생성)                   | POST   | /api/clubs                           |
+|          | [동아리 정보 수정](#3-4-동아리-정보-수정)              | PUT    | /api/clubs/{clubId}                  |
+|          | [동아리 이미지 수정](#3-5-동아리-이미지-수정)            | PUT    | /api/clubs/image/{clubId}            |
+|          | [동아리 삭제](#3-6-동아리-삭제)                   | DELETE | /api/clubs/{clubId}                  |
+|          | [동아리 가입자 목록 조회](#3-7-동아리-가입자-목록-조회)       | GET    | /api/clubs/{clubId}/member           |
+|          | [동아리 가입 신청자 목록 조회](#3-8-동아리-가입-신청자-목록-조회)  | GET    | /api/clubs/{clubId}/non-member       |
+|          | [동아리 가입 신청](#3-9-동아리-가입-신청)              | POST   | /api/clubs/{clubId}/member           |
+|          | [동아리 탈퇴](#3-10-동아리-탈퇴)                   | DELETE | /api/clubs/{clubId}/member           |
+|          | [동아리 강퇴](#3-11-동아리-강퇴)                   | DELETE | /api/clubs/{clubId}/member/{userId}  |
+|          | [가입신청 승인](#3-12-가입신청-승인)                 | PUT    | /api/clubs/{clubId}/member/{userId}  |
+|          | [동아리 운영진으로 변경](#3-13-동아리-운영진으로-변경)        | PUT    | /api/clubs/{clubId}/manager/{userId} |
+|          | [동아리 마스터 변경](#3-14-동아리-마스터-변경)            | PUT    | /api/clubs/{clubId}/master/{userId}  |
+| Post     | [동아리 게시판 글 작성](#4-1-동아리-게시판-글-작성)         | POST   | /api/post                            |
+|          | [동아리 글 조회](#4-2-동아리-글-조회)                | GET    | /api/post                            |
+|          | [동아리 글 수정](#4-3-동아리-글-수정)                | PUT    | /api/post/{postId}                   |
+|          | [동아리 글 삭제](#4-4-동아리-글-삭제)                | DELETE | /api/post/{postId}                   |
+| Comment  | [댓글 가져오기](#5-1-댓글-가져오기)                 | GET    | /api/comment                         |
+|          | [댓글 수정](#5-2-댓글-수정)                     | PUT    | /api/comment/{commentId}             |
+|          | [댓글 작성](#5-3-댓글-작성)                     | POST   | /api/comment                         |
+|          | [댓글 삭제](#5-4-댓글-삭제)                     | DELETE | /api/comment/{commentId}             |
+
 ---
 
 # 0. API 공통 사항
