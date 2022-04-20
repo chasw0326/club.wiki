@@ -114,8 +114,8 @@
 
 ```json
 {
-   "email" : "test@gmail.com",
-   "password" : "1q2w3eQWE!@#"
+    "email": "testing@gmail.com",
+    "password": "abcABC123!@#"
 }
 ```
 
