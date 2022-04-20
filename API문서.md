@@ -20,7 +20,7 @@
     - [카테고리 수정 (PUT /api/category/{id}](#2-4-카테고리-수정)
     - [카테고리 삭제 (DELETE /api/category/{id})](#2-5-카테고리-삭제)
 1. [Club](#3-club)
-    - [동아리 조회 (GET /api/clubs)](#3-1동아리-조회)
+    - [동아리 조회 (GET /api/clubs)](#3-1-동아리-조회)
     - [동아리 상세정보 조회 (GET /api/clubs/{clubId})](#3-2-동아리-상세정보-조회)
     - [동아리 생성 (POST /api/clubs)](#3-3-동아리-생성)
     - [동아리 정보 수정 (PUT /api/clubs/{clubId}](#3-4-동아리-정보-수정)
@@ -804,7 +804,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 # 3. Club 
 
-## 3-1.동아리 조회
+## 3-1. 동아리 조회
 
 - 사용자가 등록한 대학교와 같은 대학교에 있는 동아리 목록을 반환한다.
 - `페이징 옵션 O` (기본 페이징 사이즈 20)
