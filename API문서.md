@@ -51,7 +51,7 @@
 
 ## 페이징
 
-- 페이징 옵션이 필요한 경우 `page`, `size`를 추가 paramter로 전달한다.
+- 페이징 옵션이 필요한 경우 `page`, `size`를 추가 Query paramter로 전달한다.
 
 #### Request 예시
 
