@@ -103,7 +103,7 @@
 - 실패(409)
 ```json
 {
-Email already exists input: " + email
+   message: Email already exists input:{email}
 }
 ```
 ## 1-2. 로그인
@@ -352,6 +352,18 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 
+- 실패(404)(이전 비밀번호와 다를때)
+```json
+{
+   message: 이전 비밀번호와 다릅니다.
+}
+```
+- 실패(404)(확인 비밀번호와 새 비밀번호가 다를때)
+```json
+{
+   message: 확인 비밀번호가 새 비밀번호와 다릅니다.
+}
+```
 ---
 
 ## 1-8. 사용자가 작성한 글 목록
