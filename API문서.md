@@ -1522,7 +1522,12 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     "content": "포스트수정내용"
 }    
 ```
-
+- 실패(403)
+```json
+{
+    message: not a member of the club
+}
+```
 ### Response
 
 - 성공(200)
@@ -1576,6 +1581,13 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     }
 ]
 ```
+
+- 실패(403)
+```json
+{
+   message: not a member of the club
+}
+```
 ---
 
 ## 4-3. 동아리 글 수정
@@ -1604,6 +1616,12 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 
+- 실패(403)
+```json
+{
+   message: No authority to update
+}
+```
 ---
 
 ## 4-4. 동아리 글 삭제
@@ -1622,6 +1640,12 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 
+- 실패(403)
+```json
+{
+    message: No authority to delete
+}
+```
 ---
 
 # 5. Comment
