@@ -103,7 +103,7 @@
 - 실패(409)
 ```json
 {
-   message: Email already exists input:{email}
+   "message": "Email already exists input:{email}"
 }
 ```
 ## 1-2. 로그인
@@ -355,13 +355,13 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 - 실패(404)(이전 비밀번호와 다를때)
 ```json
 {
-   message: 이전 비밀번호와 다릅니다.
+   "message": "이전 비밀번호와 다릅니다."
 }
 ```
 - 실패(404)(확인 비밀번호와 새 비밀번호가 다를때)
 ```json
 {
-   message: 확인 비밀번호가 새 비밀번호와 다릅니다.
+   "message": "확인 비밀번호가 새 비밀번호와 다릅니다."
 }
 ```
 ---
@@ -1525,7 +1525,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 - 실패(403)
 ```json
 {
-    message: not a member of the club
+    "message": "not a member of the club"
 }
 ```
 ### Response
@@ -1585,7 +1585,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 - 실패(403)
 ```json
 {
-   message: not a member of the club
+   "message": "not a member of the club"
 }
 ```
 ---
@@ -1619,7 +1619,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 - 실패(403)
 ```json
 {
-   message: No authority to update
+   "message": "No authority to update"
 }
 ```
 ---
@@ -1643,7 +1643,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 - 실패(403)
 ```json
 {
-    message: No authority to delete
+    "message": "No authority to delete"
 }
 ```
 ---
