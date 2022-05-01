@@ -100,6 +100,12 @@
 
 - 성공(200)
 
+- 실패(409)
+```json
+{
+Email already exists input: " + email
+}
+```
 ## 1-2. 로그인
 
 - 사용자의 정보로 로그인한다.
