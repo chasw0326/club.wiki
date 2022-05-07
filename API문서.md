@@ -1503,9 +1503,12 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ## 3-15. 동아리 마스터인지 확인
 
----
+- 현재 로그인한 사용자의 동아리 마스터 여부를 판단한다.
 
-## 3-16. 동아리 운영진인지 확인
+### URL
+
+- `GET /api/clubs/is-master?clubId={clubId}`
+- `GET /api/clubs/is-master?clubId=1`
 
 ### Request
 
@@ -1513,9 +1516,81 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 |----------|--------------|----------|-----------------------------------------------------|
 | clubId   | query string | true    | 권한을 확인하고자 하는 동아리 ID                            |
 
+### Response
+
+- 성공(200)
+
+```json
+{
+    "result": false
+}
+
+{
+    "result": true
+}
+```
+
+---
+
+## 3-16. 동아리 운영진인지 확인
+
+- 현재 로그인한 사용자의 동아리 운영진 여부를 판단한다.
+
+### URL
+
+- `GET /api/clubs/is-manager?clubId={clubId}`
+- `GET /api/clubs/is-manager?clubId=1`
+
+### Request
+
+| param    | type         | required | description                                         |
+|----------|--------------|----------|-----------------------------------------------------|
+| clubId   | query string | true    | 권한을 확인하고자 하는 동아리 ID                            |
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "result": false
+}
+
+{
+    "result": true
+}
+```
+
 ---
 
 ## 3-17. 동아리 회원인지 확인
+
+- 현재 로그인한 사용자의 동아리 회원 여부를 판단한다.
+
+### URL
+
+- `GET /api/clubs/is-member?clubId={clubId}`
+- `GET /api/clubs/is-member?clubId=1`
+
+### Request
+
+| param    | type         | required | description                                         |
+|----------|--------------|----------|-----------------------------------------------------|
+| clubId   | query string | true    | 권한을 확인하고자 하는 동아리 ID                            |
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "result": false
+}
+
+{
+    "result": true
+}
+```
 
 ---
 
