@@ -1519,6 +1519,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ### Response
 
 - 성공(200)
+  - 사용자가 마스터 권한인 경우: true
+  - 사용자가 운영진 권한인 경우: false
+  - 사용자가 회원 권한인 경우: false
 
 ```json
 {
@@ -1550,6 +1553,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ### Response
 
 - 성공(200)
+  - 사용자가 마스터 권한인 경우: true
+  - 사용자가 운영진 권한인 경우: true
+  - 사용자가 회원 권한인 경우: false
 
 ```json
 {
@@ -1581,6 +1587,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ### Response
 
 - 성공(200)
+  - 사용자가 마스터 권한인 경우: true
+  - 사용자가 운영진 권한인 경우: true
+  - 사용자가 회원 권한인 경우: true
 
 ```json
 {
