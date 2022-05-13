@@ -10,7 +10,7 @@
 1. ~~로그백 적용~~
 1. ~~DTO 사용 방식 통일~~
 1. ~~멀티 쓰레드 구조 적용~~
-1. 유효성 검사 방식 통일
+1. ~~유효성 검사 방식 통일~~
 1. ~~페이징 처리 방법 통일~~
 1. ~~URL multi value 처리 방식~~
     - [Spring — Passing list and array of values as URL parameters](https://medium.com/@AADota/spring-passing-list-and-array-of-values-as-url-parameters-1ed9bbdf0cb2)
