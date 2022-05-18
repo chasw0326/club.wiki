@@ -1396,7 +1396,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ## 3-12. 가입신청 승인
 
-- userId에 해당하는 사용자를 동아리 멤버로 변경한다. 
+- 동아리 가입 신청을 한 userId에 해당하는 사용자를 동아리 멤버로 변경한다. 
 
 #### 제약사항
 
@@ -1404,7 +1404,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `PUT /api/clubs/{clubId}/member/{userId}`
+- `PUT /api/clubs/{clubId}/join-approval/{userId}`
 
 ### Request
 
@@ -1437,7 +1437,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ## 3-13. 동아리 멤버로 변경
 
-- userId에 해당하는 사용자를 동아리 멤버로 변경한다. (운영진 => 동아리 멤버, 동아리 멤버 => 동아리 멤버)
+- 동아리 회원인 userId에 해당하는 사용자를 동아리 멤버로 변경한다. (운영진 => 동아리 멤버, 동아리 멤버 => 동아리 멤버)
 
 #### 제약사항
 
