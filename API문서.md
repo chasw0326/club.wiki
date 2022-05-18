@@ -32,7 +32,7 @@
 |          | [동아리 탈퇴](#3-10-동아리-탈퇴)                   | DELETE | /api/clubs/{clubId}/member           |
 |          | [동아리 강퇴](#3-11-동아리-강퇴)                   | DELETE | /api/clubs/{clubId}/member/{userId}  |
 |          | [가입신청 승인](#3-12-가입신청-승인)                 | PUT    | /api/clubs/{clubId}/join-approval/{userId}  |
-|          | [동아리 멤버로 변경](#3-13-동아리-운영진으로-변경)                 | PUT    | /api/clubs/{clubId}/member/{userId}  |
+|          | [동아리 멤버로 변경](#3-13-동아리-멤버로-변경)                 | PUT    | /api/clubs/{clubId}/member/{userId}  |
 |          | [동아리 운영진으로 변경](#3-14-동아리-운영진으로-변경)        | PUT    | /api/clubs/{clubId}/manager/{userId} |
 |          | [동아리 마스터 변경](#3-15-동아리-마스터-변경)            | PUT    | /api/clubs/{clubId}/master/{userId}  |
 |          | [동아리 마스터인지 확인](#3-16-동아리-마스터인지-확인)                 | GET    | /api/clubs/{clubId}/is-master  |
