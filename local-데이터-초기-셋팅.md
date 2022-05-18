@@ -1,3 +1,13 @@
+## 목차
+
+1. [User](#user)
+1. [Category](#category)
+1. [동아리 및 동아리 가입상태](#동아리-및-동아리-가입상태)
+1. [Post](#post)
+1. [Comment](#comment)
+
+---
+
 ## User
 
 | user_id | email           | password     | university       |
@@ -9,7 +19,7 @@
 
 ## Category
 
-## Club
+## 동아리 및 동아리 가입상태
 
 | club_id | name            | university       | category_id | master_user_id | manager_user_id | member_user_id | not_joined_user_id |
 |---------|-----------------|------------------|-------------|----------------|-----------------|----------------|--------------------|
