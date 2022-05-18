@@ -1558,6 +1558,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 ```
 
+- 실패(400), 마스터가 자기 자신을 마스터로 변경하려는 경우
+
+```json
+{
+   "message": "자기 자신을 마스터로 변경할 수 없습니다."
+}
+```
+
 - 실패(403)
 
 ```json
