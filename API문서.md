@@ -32,12 +32,12 @@
 |          | [동아리 탈퇴](#3-10-동아리-탈퇴)                   | DELETE | /api/clubs/{clubId}/member           |
 |          | [동아리 강퇴](#3-11-동아리-강퇴)                   | DELETE | /api/clubs/{clubId}/member/{userId}  |
 |          | [가입신청 승인](#3-12-가입신청-승인)                 | PUT    | /api/clubs/{clubId}/join-approval/{userId}  |
-|          | [동아리 멤버로 변경]()                 | PUT    | /api/clubs/{clubId}/member/{userId}  |
-|          | [동아리 운영진으로 변경](#3-13-동아리-운영진으로-변경)        | PUT    | /api/clubs/{clubId}/manager/{userId} |
-|          | [동아리 마스터 변경](#3-14-동아리-마스터-변경)            | PUT    | /api/clubs/{clubId}/master/{userId}  |
-|          | [동아리 마스터인지 확인](#3-15-동아리-마스터인지-확인)                 | GET    | /api/clubs/{clubId}/is-master  |
-|          | [동아리 운영진인지 확인](#3-16-동아리-운영진인지-확인)        | GET    | /api/clubs/{clubId}/is-manager |
-|          | [동아리 회원인지 확인](#3-17-동아리-회원인지-확인)            | GET    | /api/clubs/{clubId}/is-member  |
+|          | [동아리 멤버로 변경](#3-13-동아리-운영진으로-변경)                 | PUT    | /api/clubs/{clubId}/member/{userId}  |
+|          | [동아리 운영진으로 변경](#3-14-동아리-운영진으로-변경)        | PUT    | /api/clubs/{clubId}/manager/{userId} |
+|          | [동아리 마스터 변경](#3-15-동아리-마스터-변경)            | PUT    | /api/clubs/{clubId}/master/{userId}  |
+|          | [동아리 마스터인지 확인](#3-16-동아리-마스터인지-확인)                 | GET    | /api/clubs/{clubId}/is-master  |
+|          | [동아리 운영진인지 확인](#3-17-동아리-운영진인지-확인)        | GET    | /api/clubs/{clubId}/is-manager |
+|          | [동아리 회원인지 확인](#3-18-동아리-회원인지-확인)            | GET    | /api/clubs/{clubId}/is-member  |
 | Post     | [동아리 게시판 글 작성](#4-1-동아리-게시판-글-작성)         | POST   | /api/post                            |
 |          | [동아리 글 조회](#4-2-동아리-글-조회)                | GET    | /api/post                            |
 |          | [동아리 글 수정](#4-3-동아리-글-수정)                | PUT    | /api/post/{postId}                   |
