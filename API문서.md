@@ -31,7 +31,8 @@
 |          | [동아리 가입 신청](#3-9-동아리-가입-신청)              | POST   | /api/clubs/{clubId}/member           |
 |          | [동아리 탈퇴](#3-10-동아리-탈퇴)                   | DELETE | /api/clubs/{clubId}/member           |
 |          | [동아리 강퇴](#3-11-동아리-강퇴)                   | DELETE | /api/clubs/{clubId}/member/{userId}  |
-|          | [가입신청 승인](#3-12-가입신청-승인)                 | PUT    | /api/clubs/{clubId}/member/{userId}  |
+|          | [가입신청 승인](#3-12-가입신청-승인)                 | PUT    | /api/clubs/{clubId}/join-approval/{userId}  |
+|          | [동아리 멤버로 변경]()                 | PUT    | /api/clubs/{clubId}/member/{userId}  |
 |          | [동아리 운영진으로 변경](#3-13-동아리-운영진으로-변경)        | PUT    | /api/clubs/{clubId}/manager/{userId} |
 |          | [동아리 마스터 변경](#3-14-동아리-마스터-변경)            | PUT    | /api/clubs/{clubId}/master/{userId}  |
 |          | [동아리 마스터인지 확인](#3-15-동아리-마스터인지-확인)                 | GET    | /api/clubs/{clubId}/is-master  |
@@ -1424,9 +1425,67 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
+- 실패(403), 가입 신청을 하지 않은 사용자를 동아리 멤버로 변경하려는 경우
+
+```json
+{
+   "message": "가입 신청 대기중인 회원만 가입신청 승인을 할 수 있습니다."
+}
+```
+
 ---
 
-## 3-13. 동아리 운영진으로 변경
+## 3-13. 동아리 멤버로 변경
+
+- userId에 해당하는 사용자를 동아리 멤버로 변경한다. (운영진 => 동아리 멤버, 동아리 멤버 => 동아리 멤버)
+
+#### 제약사항
+
+- 동아리 마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `PUT /api/clubs/{clubId}/member/{userId}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```
+```
+
+- 실패(403)
+
+```json
+{
+   "message": "권한이 없습니다."
+}
+```
+
+- 실패(403), 마스터가 자기 자신을 동아리 멤버로 변경하려는 경우
+
+```json
+{
+   "message": "마스터는 동아리 멤버로 변경할 수 없습니다."
+}
+```
+
+- 실패(403), 동아리 멤버가 아닌 사용자를 동아리 멤버로 변경하려는 경우
+  - 동아리 멤버가 아닌 사용자를 동아리 멤버로 변경하고 싶다면 `'가입신청 승인' API`를 사용할 것
+
+```json
+{
+   "message": "동아리 회원이 아닌 사용자는 동아리 멤버로 변경할 수 없습니다."
+}
+```
+
+---
+
+## 3-14. 동아리 운영진으로 변경
 
 - userId에 해당하는 사용자를 동아리 운영진으로 변경한다. 
 
@@ -1465,9 +1524,17 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
+- 실패(403), 동아리 멤버가 아닌 사용자를 운영진으로 변경하려는 경우
+
+```json
+{
+   "message": "동아리 회원이 아닌 사용자는 운영진으로 변경할 수 없습니다."
+}
+```
+
 ---
 
-## 3-14. 동아리 마스터 변경
+## 3-15. 동아리 마스터 변경
 
 - 동아리 마스터(관리자)를 userId에 해당하는 사용자로 변경한다 
 
@@ -1501,7 +1568,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-15. 동아리 마스터인지 확인
+## 3-16. 동아리 마스터인지 확인
 
 - 현재 로그인한 사용자의 동아리 마스터 여부를 판단한다.
 
@@ -1529,7 +1596,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-16. 동아리 운영진인지 확인
+## 3-17. 동아리 운영진인지 확인
 
 - 현재 로그인한 사용자의 동아리 운영진 여부를 판단한다.
 
@@ -1557,7 +1624,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 3-17. 동아리 회원인지 확인
+## 3-18. 동아리 회원인지 확인
 
 - 현재 로그인한 사용자의 동아리 회원 여부를 판단한다.
 
