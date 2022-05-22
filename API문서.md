@@ -14,7 +14,7 @@
 |          | [사용자의 내 정보 화면](#1-7-사용자의-내-정보-화면)         | GET    | /api/user/password                   |
 |          | [사용자의 비밀번호 변경](#1-7-사용자의-비밀번호-변경)        | POST   | /api/user/password                   |
 |          | [사용자가 작성한 글 목록](#1-8-사용자가-작성한-글-목록)       | GET    | /api/user/posts                      |
-|          | [사용자가 작성한 댓글목록](#1-8-사용자가-작성한-댓글목록)      | GET    | /api/user/comments                   |
+|          | [사용자가 작성한 댓글목록](#1-9-사용자가-작성한-댓글목록)      | GET    | /api/user/comments                   |
 | Category | [카테고리 목록 조회](#2-1-카테고리-목록-조회)            | GET    | /api/category                        |
 |          | [카테고리 조회](#2-2-카테고리-조회)                 | GET    | /api/category/{id}                   |
 |          | [카테고리 생성](#2-3-카테고리-생성)                 | POST   | /api/category                        |
@@ -63,7 +63,7 @@
 
 - [동아리 조회](#3-1-동아리-조회)
 - [사용자가 작성한 글 목록](#1-8-사용자가-작성한-글-목록)
-- [사용자가 작성한 댓글목록](#1-8-사용자가-작성한-댓글목록)
+- [사용자가 작성한 댓글목록](#1-9-사용자가-작성한-댓글목록)
 - [동아리 글 조회](#4-2-동아리-글-조회)
 
 # 1. User 
@@ -139,6 +139,11 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
   if (accessToken && accessToken !== null) {
     headers.append("Authorization", "Bearer " + accessToken);
   }
+```
+
+- 실패(403)
+```json
+   "message" : "아이디나 비밀번호를 확인하세요."
 ```
 ---
 
@@ -473,7 +478,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 
 ---
-## 1-8. 사용자가 작성한 댓글목록
+## 1-9. 사용자가 작성한 댓글목록
 
 - 사용자가 작성한 댓글 목록을 가져온다.
 
@@ -1778,10 +1783,16 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 
-- 실패(403)
+- 글 작성자가 아닐 경우(403)
 ```json
 {
    "message": "No authority to update"
+}
+```
+- 동아리 회원이 아닐 경우(403)
+```json
+{
+   "message": "not a member of the club"
 }
 ```
 ---
@@ -1857,7 +1868,12 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     ]
 }
 ```
- 
+- 글을 찾을 수 없는 경우(400)
+```json
+{
+   "message" : "Can not find post by postId: {}"
+}
+```
 ---
 
 ## 5-2. 댓글 수정
@@ -1884,6 +1900,12 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 
+- 실패(403)
+```json
+{ 
+   "message" : "No Authority to update"
+}
+```
 ---
 
 ## 5-3. 댓글 작성
@@ -1930,5 +1952,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ### Response
 
 - 성공(200)
+
+- 실패(403)
+```json
+{ 
+   "message" : "No Authority to delete"
+}
+```
+
+
 
 ---
