@@ -574,7 +574,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 - 실패(400)
    - 사이즈 초과
 ```json
-       {
+{
     "message": "Maximum upload size exceeded; nested exception is java.lang.IllegalStateException: org.apache.tomcat.util.http.fileupload.impl.FileSizeLimitExceededException: The field profileImage exceeds its maximum permitted size of 1048576 bytes."
 }
 ```
