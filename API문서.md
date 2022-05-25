@@ -550,15 +550,11 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 ## 1-11. 사용자 이미지 수정
 
-- 동아리 이미지 정보를 수정할 수 있다.
-
-#### 제약사항
-
-- 동아리 마스터 권한인 사용자만 사용가능
+- 사용자 이미지 정보를 수정할 수 있다.
 
 ### URL
 
-- `PUT /api/clubs/image/{clubId}`
+- `PUT /api/user/image`
 
 ### Request
 
@@ -568,11 +564,22 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 |-------------|-----------|----------|-----------------------------|
 | profileImage   | image     | true     | 사용자 프로필 이미지          |
 
+### Request 예시
+![image](https://user-images.githubusercontent.com/99577463/170206490-bdd0b63d-4350-47a1-8df0-6d1ccfc1fc32.png)
 
 ### Response
 
 - 성공(200)
 
+- 실패(400)
+   - 사이즈 초과
+```json
+       {
+    "message": "Maximum upload size exceeded; nested exception is java.lang.IllegalStateException: org.apache.tomcat.util.http.fileupload.impl.FileSizeLimitExceededException: The field profileImage exceeds its maximum permitted size of 1048576 bytes."
+}
+```
+
+### Response
 ---
 
 
