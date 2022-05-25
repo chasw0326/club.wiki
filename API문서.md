@@ -12,9 +12,10 @@
 |          | [사용자의 정보 조회](#1-5-사용자의-정보-조회)            | GET    | /api/user                            |
 |          | [사용자의 정보 수정](#1-6-사용자의-정보-수정)            | PUT    | /api/user                            |
 |          | [사용자의 내 정보 화면](#1-7-사용자의-내-정보-화면)         | GET    | /api/user/password                   |
-|          | [사용자의 비밀번호 변경](#1-7-사용자의-비밀번호-변경)        | POST   | /api/user/password                   |
-|          | [사용자가 작성한 글 목록](#1-8-사용자가-작성한-글-목록)       | GET    | /api/user/posts                      |
-|          | [사용자가 작성한 댓글목록](#1-9-사용자가-작성한-댓글목록)      | GET    | /api/user/comments                   |
+|          | [사용자의 비밀번호 변경](#1-8-사용자의-비밀번호-변경)        | POST   | /api/user/password                   |
+|          | [사용자가 작성한 글 목록](#1-9-사용자가-작성한-글-목록)       | GET    | /api/user/posts                      |
+|          | [사용자가 작성한 댓글목록](#1-10-사용자가-작성한-댓글목록)      | GET    | /api/user/comments                   |
+|          | [사용자 이미지 수정](#1-11-사용자-이미지-수정)            | PUT    | /api/user/image            |
 | Category | [카테고리 목록 조회](#2-1-카테고리-목록-조회)            | GET    | /api/category                        |
 |          | [카테고리 조회](#2-2-카테고리-조회)                 | GET    | /api/category/{id}                   |
 |          | [카테고리 생성](#2-3-카테고리-생성)                 | POST   | /api/category                        |
@@ -339,7 +340,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 1-7. 사용자의 비밀번호 변경
+## 1-8. 사용자의 비밀번호 변경
 
 - 비밀번호를 변경한다.
 
@@ -375,7 +376,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 ---
 
-## 1-8. 사용자가 작성한 글 목록
+## 1-9. 사용자가 작성한 글 목록
 
 - 사용자가 작성한 글 목록을 가져온다.
 
@@ -478,7 +479,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 
 ---
-## 1-9. 사용자가 작성한 댓글목록
+## 1-10. 사용자가 작성한 댓글목록
 
 - 사용자가 작성한 댓글 목록을 가져온다.
 
@@ -547,6 +548,30 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     }
 ]
 ```
+## 3-5. 동아리 이미지 수정
+
+- 동아리 이미지 정보를 수정할 수 있다.
+
+#### 제약사항
+
+- 동아리 마스터 권한인 사용자만 사용가능
+
+### URL
+
+- `PUT /api/clubs/image/{clubId}`
+
+### Request
+
+- Content-type: `image/png`, `image/jpeg`, `image/jpg` 등 `image/**`만 지원
+
+| param       | type      | required | description                 |
+|-------------|-----------|----------|-----------------------------|
+| profileImage   | image     | true     | 사용자 프로필 이미지          |
+
+
+### Response
+
+- 성공(200)
 
 ---
 
