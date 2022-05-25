@@ -579,7 +579,24 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 
-### Response
+- 실패(400)
+  - 이미지 파일형식이 아닌 다른 파일을 업로드한 경우
+
+```json
+{
+    "message": "이미지 파일 형식만 업로드 할 수 있습니다."
+}
+```
+
+- 실패(400)
+  - 서버에서 파일을 읽는 데 실패한 경우 
+
+```json
+{
+    "message": "일시적인 에러가 발생했습니다. 반복적으로 에러 발생 시 관리자에게 문의해주세요."
+}
+```
+
 ---
 
 
@@ -1131,7 +1148,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 
 - 실패(400)
-  - 서버에서 파일 읽는 데 실패한 경우 
+  - 서버에서 파일을 읽는 데 실패한 경우 
 
 ```json
 {
