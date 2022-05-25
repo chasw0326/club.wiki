@@ -548,7 +548,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     }
 ]
 ```
-## 3-5. 동아리 이미지 수정
+## 1-11. 사용자 이미지 수정
 
 - 동아리 이미지 정보를 수정할 수 있다.
 
