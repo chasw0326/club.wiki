@@ -153,6 +153,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ## 1-3. 사용자의 가입 동아리 조회
 
 - 사용자가 가입한 동아리 목록을 반환한다.
+- `페이징 옵션 O`
 
 ### URL
 
@@ -212,6 +213,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ## 1-4. 사용자의 가입신청 동아리 조회
 
 - 가입신청을 했지만 가입이 완료되지 않은 동아리 목록을 반환한다.
+- `페이징 옵션 O`
 
 ### URL
 
@@ -1204,6 +1206,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ## 3-7. 동아리 가입자 목록 조회
 
 - 클럽에 가입한 사용자 목록을 반환한다.
+- `페이징 옵션 O`
 
 #### 제약사항
 
@@ -1275,6 +1278,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ## 3-8. 동아리 가입 신청자 목록 조회
 
 - 클럽에 가입신청을 한 사용자 목록을 반환한다.
+- `페이징 옵션 O`
 
 #### 제약사항
 
