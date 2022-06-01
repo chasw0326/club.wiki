@@ -843,7 +843,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ## 3-1. 동아리 조회
 
 - 사용자가 등록한 대학교와 같은 대학교에 있는 동아리 목록을 반환한다.
-- `페이징 옵션 O` (기본 페이징 사이즈 20)
+- `페이징 옵션 O` (기본 페이징 사이즈 5)
 
 ### URL
 
