@@ -39,9 +39,5 @@
 
 
 
-PK값들은 no를 붙여서 구성했음
-ex) Board의 PK는 bno, Reply의 PK는 rno
-모든 테이블은 다대일 단방향으로 이루어져잇습니다.
-
 
 
