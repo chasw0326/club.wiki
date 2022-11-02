@@ -1,7 +1,41 @@
-## common
+# CLUB
+
+## 회원가입
+
+![image](https://user-images.githubusercontent.com/76390004/199516573-93db553a-97a1-493d-9b4a-cc1c6be05982.png)
+
+회원 가입을 하는 기능입니다. 
+
+
+## 로그인
+
+![image](https://user-images.githubusercontent.com/76390004/199520604-08511c70-1e13-448b-ae12-be8882958936.png)
+
+
+로그인 화면입니다.
+
+## 메인화면
+
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/76390004/199544811-0bc23309-a2ac-4d46-a2aa-afe116a06939.gif)
+
+- 좌측
+  - 스크롤을 하여 가입한 동아리들을 확인할 수 있습니다.
+- 우측
+  - 작은 아이콘으로 가입한 동아리들을 확인할 수 있습니다. 
+    - 클릭시 동아리 페이지로 이동합니다.
+  - 각 동아리들의 최근 소식들을 확인할 수 있습니다.
+    - 클릭시 해당 포스트로 이동합니다.
+## 동아리
+
+![image](https://user-images.githubusercontent.com/76390004/199542694-36fb74d7-1267-418e-9103-49b0ae56c8ca.png)
+
+
+
 PK값들은 no를 붙여서 구성했음
 ex) Board의 PK는 bno, Reply의 PK는 rno
 모든 테이블은 다대일 단방향으로 이루어져잇습니다.
+
+
 
 ## to Front
 1. 로그인은 이메일로 할것 email, password json으로 보내주시길 [POST]
