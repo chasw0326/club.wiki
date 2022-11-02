@@ -1,19 +1,19 @@
 # CLUB
 
-## 회원가입
+# 회원가입
 
 ![image](https://user-images.githubusercontent.com/76390004/199516573-93db553a-97a1-493d-9b4a-cc1c6be05982.png)
 
 - 각 정보를 작성하여 회원가입을 할 수 있습니다.
 
-## 로그인
+# 로그인
 
 ![image](https://user-images.githubusercontent.com/76390004/199520604-08511c70-1e13-448b-ae12-be8882958936.png)
 
 
 - 아이디와 비밀번호를 입력하여 로그인을 할 수 있습니다.
 
-## 메인화면
+# 메인화면
 
 ![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/76390004/199544811-0bc23309-a2ac-4d46-a2aa-afe116a06939.gif)
 
